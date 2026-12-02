@@ -74,10 +74,10 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
       <div class="fact fade">
         <b data-i18n="fo.hx.t">Hands-on development</b>
         <ul class="duty-list" data-i18n-html="fo.hx.d">
-          <li><b>Equipment control &amp; real time</b> — semiconductor automation equipment: serial-I/O drivers (RS-232/422/485) for robot arms, pumps and temperature controllers; control-system upgrade on the pSOS real-time OS</li>
-          <li><b>Kernels &amp; drivers</b> — embedded OS (XScale/ARM) and server OS (SMP) kernels; syscall-intercepting driver for the Linux audit system (LxBSM); Linux board bring-up (MPC8260, bootloader, flash)</li>
-          <li><b>Banking framework</b> — ProFrame, a C-based core-banking framework (Shinhan Bank next-gen)</li>
-          <li><b>Now (2026–)</b> — 16 services designed and built solo: quantum middleware, smart contracts, exchange and mall, Android collector app, MAVLink v2 drone-console simulator, on-device pose inference</li>
+          <li><b>Now (2026–)</b> — 16 live services designed and built solo with AI coding agents</li>
+          <li><b>Robotics-adjacent</b> — multi-aircraft drone console on MAVLink v2 with its own simulator, geofence upload and airspace checks; on-device pose inference from a phone camera; world-tracking web AR</li>
+          <li><b>Middleware &amp; platforms</b> — vendor-neutral quantum computing middleware (IBM, IQM, IonQ); smart contracts (Solidity); order-book exchange and multi-vendor mall; Android collector app</li>
+          <li><b>Foundation</b> — kernels, device drivers and real-time control; ProFrame, a C-based core-banking framework</li>
         </ul>
       </div>
       <div class="fact fade">
@@ -104,9 +104,8 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
     <div class="stack fade">
       <div class="stack-h" data-i18n="fo.st.t">Tech stack</div>
       <dl>
-        <dt data-i18n="fo.st.l1">Languages</dt><dd>C, C++, Python, TypeScript · JavaScript, Java, Solidity, C#, SQL, Shell <span data-i18n="fo.st.legacy">(earlier: Pro*C, COBOL, Perl)</span></dd>
-        <dt data-i18n="fo.st.l2">Systems</dt><dd data-i18n="fo.st.d2">Linux / Unix kernels, device drivers, pSOS RTOS, serial communication, process control, board bring-up</dd>
-        <dt data-i18n="fo.st.l3">Hardware debugging</dt><dd data-i18n="fo.st.d3">Logic analyzer, oscilloscope, function generator, BDM</dd>
+        <dt data-i18n="fo.st.l1">Languages</dt><dd>C, C++, Python, TypeScript · JavaScript, Java, Solidity, C#, SQL, Shell</dd>
+        <dt data-i18n="fo.st.l2">Systems</dt><dd data-i18n="fo.st.d2">Linux kernel, device drivers, real-time OS, serial communication, embedded board bring-up</dd>
         <dt data-i18n="fo.st.l4">Protocols &amp; graphics</dt><dd>MAVLink v2, WebGL2 · WebGPU, Web AR, Unity WebGL</dd>
         <dt data-i18n="fo.st.l5">Quantum</dt><dd>Qiskit, PennyLane, Qrisp, Perceval, CUDA-Q · IBM, IQM, IonQ · H100 / GB10</dd>
         <dt data-i18n="fo.st.l6">Infrastructure</dt><dd>Cloudflare Pages · Workers · D1 · Tunnel, GitHub Actions, launchd</dd>
@@ -318,12 +317,11 @@ const _L = {
 
     "fo.sum.tag":"요약","fo.sum.h2":_yrs+"년째, 하나의 트랙",
     "fo.hx.t":"직접 개발",
-    "fo.hx.d":"<li><b>장비 제어·실시간</b> — 반도체 자동화 장비: 로봇 암·펌프·온도 제어기 직렬 통신(RS-232/422/485) I/O 드라이버, 실시간 OS(pSOS) 기반 제어 시스템 업그레이드</li><li><b>커널·드라이버</b> — 임베디드 OS(XScale/ARM)·서버 OS(SMP) 커널, 리눅스 감사 시스템(LxBSM) 시스템콜 가로채기 드라이버, 리눅스 보드 이식(MPC8260·부트로더·플래시)</li><li><b>금융 프레임워크</b> — C 기반 코어뱅킹 프레임워크 ProFrame(신한은행 차세대)</li><li><b>현재(2026–)</b> — 서비스 16종 1인 설계·구현: 양자 미들웨어, 스마트 컨트랙트, 거래소·쇼핑몰, 안드로이드 수집 앱, MAVLink v2 드론 관제 시뮬레이터, 온디바이스 자세 추론</li>",
+    "fo.hx.d":"<li><b>현재(2026–)</b> — AI 코딩 에이전트 기반 서비스 16종 1인 설계·구현·운영</li><li><b>로봇 인접</b> — MAVLink v2 다중 기체 드론 관제 콘솔(자체 시뮬레이터·지오펜스 업로드·공역 검사), 폰 카메라 온디바이스 자세 추론, 월드 트래킹 웹 AR</li><li><b>미들웨어·플랫폼</b> — 벤더 중립 양자 컴퓨팅 미들웨어(IBM·IQM·IonQ), 스마트 컨트랙트(Solidity), 호가창 거래소·멀티벤더 쇼핑몰, 안드로이드 수집 앱</li><li><b>기반</b> — 커널·디바이스 드라이버·실시간 제어, C 기반 코어뱅킹 프레임워크 ProFrame</li>",
     "fo.f1.t":"배경",
     "fo.f1.d":"<li><b>학력</b> — KAIST 전산학 학사(1990–1997), 서울대학교 컴퓨터공학 석사(2001–2004)</li><li><b>해외</b> — 미국 캘리포니아 현지 근무 2년 6개월(AIO Corporation)</li><li><b>리더십</b> — 여섯 개 조직 CTO 또는 기술총괄, 가장 최근은 EY한영·오리엔텀·위즈돔</li>",
-    "fo.st.t":"기술 스택","fo.st.l1":"언어","fo.st.legacy":"(이전: Pro*C, COBOL, Perl)",
-    "fo.st.l2":"시스템","fo.st.d2":"리눅스·유닉스 커널, 디바이스 드라이버, pSOS 실시간 OS, 직렬 통신, 공정 제어, 보드 이식",
-    "fo.st.l3":"하드웨어 디버깅","fo.st.d3":"로직 분석기, 오실로스코프, 함수 발생기, BDM",
+    "fo.st.t":"기술 스택","fo.st.l1":"언어",
+    "fo.st.l2":"시스템","fo.st.d2":"리눅스 커널, 디바이스 드라이버, 실시간 OS, 직렬 통신, 임베디드 보드 이식",
     "fo.st.l4":"프로토콜·그래픽","fo.st.l5":"양자","fo.st.l6":"인프라",
     "fo.st.l7":"AI 도구","fo.st.d7":"AI 코딩 에이전트(Claude Code 등)",
     "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 커널 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼(bada·타이젠)</li><li><b>금융</b> — C 기반 코어뱅킹 프레임워크 ProFrame(신한은행 차세대), 은행 계정계 다운사이징</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼, 온체인 복권(BOR, 자체 서비스)</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li><li><b>AI 기반 개발·운영</b> — AI 코딩 에이전트로 서비스 16종 1인 개발, 현재 상시 운영 중</li>",
