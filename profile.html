@@ -153,8 +153,13 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           </tr>
           <tr>
             <td class="mono">2008.01–2014.03<span class="dur" data-i18n="fo.e1.dur">(6 yr 3 mo.)</span></td>
-            <td class="role"><span class="badge eng" data-i18n="fo.tier.eng">Engineer</span><br><span data-i18n="fo.e1.role">TmaxCore → S-Core, Tech Lab — Head of Core Dept. 3</span></td>
-            <td><ul class="duty-list" data-i18n-html="fo.e1.duties"><li>Directed Java platform (JVM, OSGi), multimedia engine, device subsystems (USB, printer, WLAN), ACPI power management</li><li>Samsung Electronics mobile projects — bada/SLP UI &amp; graphics, flash-only file system</li><li>Tizen Web/Native UI frameworks, core graphics (EFL, Mali DDK)</li><li>Android graphics optimization (HWUI), Janus mobile virtualization</li><li>Side engagement (Extrus, 2010) — Android syscall-hooking security kernel module</li></ul></td>
+            <td class="role"><span class="badge dev" data-i18n="fo.tier.mgmt">Management</span><br><span data-i18n="fo.e1.role">TmaxCore → S-Core, Tech Lab — Head of Core Dept. 3</span></td>
+            <td><ul class="duty-list" data-i18n-html="fo.e1.duties"><li>Directed Java platform (JVM, OSGi), multimedia engine, device subsystems (USB, printer, WLAN), ACPI power management</li><li>Samsung Electronics mobile projects — bada/SLP UI &amp; graphics, flash-only file system</li><li>Tizen Web/Native UI frameworks, core graphics (EFL, Mali DDK)</li><li>Android graphics optimization (HWUI), Janus mobile virtualization</li></ul></td>
+          </tr>
+          <tr>
+            <td class="mono">2010.05–2010.09<span class="dur" data-i18n="fo.e5.dur">(5 mo.)</span></td>
+            <td class="role"><span class="badge eng" data-i18n="fo.tier.eng">Engineer</span><br><span data-i18n="fo.e5.role">Extrus — Part-time Engineer</span></td>
+            <td><ul class="duty-list" data-i18n-html="fo.e5.duties"><li>Smartphone security project (SK C&amp;C, InfoSec)</li><li>Android 2.1 syscall-hooking framework</li><li>Security kernel module (LKM) with hot-pluggable extension filters</li><li>Validated on the emulator and Galaxy S</li></ul></td>
           </tr>
           <tr>
             <td class="mono">2003.04–2007.12<span class="dur" data-i18n="fo.e4.dur">(4 yr 9 mo.)</span></td>
@@ -245,6 +250,8 @@ const _L = {
     "fo.r8.dur":"(2 yr 2 mo.)",
     "fo.e1.role":"TmaxCore → S-Core, Tech Lab — Head of Core Dept. 3",
     "fo.e1.dur":"(6 yr 3 mo.)",
+    "fo.e5.role":"Extrus — Part-time Engineer",
+    "fo.e5.dur":"(5 mo.)",
     "fo.e4.role":"TmaxSoft, Tech Lab — OS Team Lead",
     "fo.e4.dur":"(4 yr 9 mo.)",
     "fo.e2.role":"Ingen — Senior Researcher",
@@ -303,7 +310,10 @@ const _L = {
     "fo.r8.duties":"<li>DB 암호화 솔루션(EdgeDB V3) 개발 총괄</li><li>오라클·MSSQL·알티베이스·티베로 등 다중 DB 지원</li><li>제1금융권 대상 칼럼 암호화 모듈</li><li>국가 인증(ARIA/SEED) 대응</li>",
     "fo.e1.role":"티맥스코어 → S-Core 기술연구소 — 코어3실장(수석연구원)",
     "fo.e1.dur":"(6년 3개월)",
-    "fo.e1.duties":"<li>자바 플랫폼(JVM·OSGi)·멀티미디어 엔진·디바이스 서브시스템(USB·프린터·무선랜)·ACPI 전원관리 개발 총괄</li><li>삼성전자 모바일 과제 — bada/SLP UI·그래픽스, 플래시 전용 파일시스템</li><li>타이젠 Web/Native UI 프레임워크·코어 그래픽스(EFL·Mali DDK)</li><li>안드로이드 그래픽스 최적화(HWUI)·Janus 모바일 가상화</li><li>병행 파트타임(Extrus, 2010) — 안드로이드 시스템콜 후킹 보안 커널 모듈</li>",
+    "fo.e1.duties":"<li>자바 플랫폼(JVM·OSGi)·멀티미디어 엔진·디바이스 서브시스템(USB·프린터·무선랜)·ACPI 전원관리 개발 총괄</li><li>삼성전자 모바일 과제 — bada/SLP UI·그래픽스, 플래시 전용 파일시스템</li><li>타이젠 Web/Native UI 프레임워크·코어 그래픽스(EFL·Mali DDK)</li><li>안드로이드 그래픽스 최적화(HWUI)·Janus 모바일 가상화</li>",
+    "fo.e5.role":"Extrus — 파트타임 엔지니어",
+    "fo.e5.dur":"(5개월)",
+    "fo.e5.duties":"<li>스마트폰 보안 프로젝트(SK C&amp;C·인포섹)</li><li>안드로이드 2.1 시스템콜 후킹 프레임워크</li><li>확장 필터를 동적 hot-plug 하는 보안 커널 모듈(LKM)</li><li>에뮬레이터·갤럭시 S 적용 시험</li>",
     "fo.e4.role":"티맥스소프트 기술연구소 — 운영체제 팀장(책임연구원)",
     "fo.e4.dur":"(4년 9개월)",
     "fo.e4.duties":"<li>임베디드 OS 1.0 개발 총괄 — XScale/ARM, 멀티태스킹·가상메모리·플래시 파일시스템·TCP/IP</li><li>범용 서버 OS 2.0 개발 총괄 — SMP·멀티유저</li><li>커널 동기화·스케줄러·IPC</li><li>은행 계정계 다운사이징(한미은행 메인프레임→유닉스)·신한은행 차세대 — 공통 모듈</li>",
