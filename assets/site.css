@@ -331,6 +331,13 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
 .duty-list .svc-list li::before{content:none}
 .duty-list .svc-list b{font-family:var(--font-mono);font-size:11px;font-weight:600;color:var(--ink);padding-top:1px}
 .duty-list .svc-list i{font-style:normal;font-family:var(--font-mono);font-size:10px;color:var(--text-dim);border:1px solid var(--border);border-radius:4px;padding:0 5px;margin-left:4px;white-space:nowrap}
+/* 기술 스택 — 라벨:값 두 칸, 좁은 화면에선 위아래로 */
+.stack{margin-top:18px;border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:9px;padding:20px;background:var(--surface)}
+.stack-h{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:12px}
+.stack dl{display:grid;grid-template-columns:170px 1fr;gap:9px 18px;margin:0}
+.stack dt{font-family:var(--font-mono);font-size:11.5px;color:var(--text-dim);padding-top:2px}
+.stack dd{margin:0;font-size:13.5px;color:var(--text2);line-height:1.55}
+@media(max-width:700px){.stack dl{grid-template-columns:1fr;gap:2px}.stack dd{margin-bottom:9px}}
 .fact .duty-list{margin-top:7px;min-width:0;gap:7px}
 .fact .duty-list li{font-size:13.5px;line-height:1.58}
 .fact .duty-list b{display:inline;font-size:inherit;font-weight:600;color:var(--ink);margin:0}

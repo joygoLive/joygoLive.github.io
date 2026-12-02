@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>joygoLive — Founder</title>
-<meta name="description" content="Founder of joygoLive. Systems engineer and technical leader since 1997 — operating systems, security, blockchain infrastructure, quantum computing middleware, and now AI-assisted solo development and live service operations." />
+<meta name="description" content="Systems software engineer since 1997 and founder of joygoLive — equipment control, kernels and device drivers, security, blockchain infrastructure, quantum computing middleware, and now AI-assisted solo development and live service operations." />
 <meta property="og:title" content="joygoLive — Founder" />
-<meta property="og:description" content="Founder of joygoLive. Systems engineer and technical leader since 1997 — operating systems, security, blockchain infrastructure, quantum computing middleware, and now AI-assisted solo development and live service operations." />
+<meta property="og:description" content="Systems software engineer since 1997 and founder of joygoLive — equipment control, kernels and device drivers, security, blockchain infrastructure, quantum computing middleware, and now AI-assisted solo development and live service operations." />
 <meta property="og:type" content="website" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
 <meta name="theme-color" id="themeColor" content="#ffffff" />
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css?v=20261202c" />
+<link rel="stylesheet" href="assets/site.css?v=20261202d" />
 <script>try{var t=localStorage.getItem('joygo_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}
 try{var d=document.documentElement.getAttribute('data-theme');
 document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(prefers-color-scheme:dark)').matches))?'#0b0e11':'#ffffff';}catch(e){}</script>
@@ -56,10 +56,10 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
 <section class="hero">
   <div class="wrap">
     <div class="hero-top">
-      <div class="hero-kicker mono" data-i18n="fo.kicker">Founder</div>
+      <div class="hero-kicker mono" data-i18n="fo.kicker">Systems software engineer · Founder</div>
     </div>
     <h1 data-i18n="fo.h1">Career summary</h1>
-    <p class="lead" data-i18n="fo.lead">Systems engineer and technical leader since 1997. Operating systems and security first, then financial, mobility, and blockchain platforms and quantum computing middleware; now building and running 16 live services solo with AI coding agents.</p>
+    <p class="lead" data-i18n="fo.lead">Systems software engineer writing code since 1997. Started in equipment control, kernels, and device drivers; went on to a core-banking framework, security, blockchain, and quantum computing middleware. Now designing, building, and running 16 live services solo with AI coding agents.</p>
   </div>
 </section>
 
@@ -72,12 +72,13 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
     </div>
     <div class="facts">
       <div class="fact fade">
-        <b data-i18n="fo.f1.t">Education</b>
-        <span data-i18n="fo.f1.d">B.S. in Computer Science, KAIST (1990–1997). M.S. in Computer Engineering, Seoul National University (2001–2004).</span>
-      </div>
-      <div class="fact fade">
-        <b data-i18n="fo.f2.t">Leadership</b>
-        <span data-i18n="fo.f2.d">CTO or technical director at six organizations, most recently EY Hanyoung, Orientum, and Wizdom.</span>
+        <b data-i18n="fo.hx.t">Hands-on development</b>
+        <ul class="duty-list" data-i18n-html="fo.hx.d">
+          <li><b>Equipment control &amp; real time</b> — semiconductor automation equipment: serial-I/O drivers (RS-232/422/485) for robot arms, pumps and temperature controllers; control-system upgrade on the pSOS real-time OS</li>
+          <li><b>Kernels &amp; drivers</b> — embedded OS (XScale/ARM) and server OS (SMP) kernels; syscall-intercepting driver for the Linux audit system (LxBSM); Linux board bring-up (MPC8260, bootloader, flash)</li>
+          <li><b>Banking framework</b> — ProFrame, a C-based core-banking framework (Shinhan Bank next-gen)</li>
+          <li><b>Now (2026–)</b> — 16 services designed and built solo: quantum middleware, smart contracts, exchange and mall, Android collector app, MAVLink v2 drone-console simulator, on-device pose inference</li>
+        </ul>
       </div>
       <div class="fact fade">
         <b data-i18n="fo.f3.t">Range</b>
@@ -90,6 +91,27 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           <li><b>AI-assisted development &amp; operations</b> — 16 services built solo with AI coding agents, all in live operation</li>
         </ul>
       </div>
+      <div class="fact fade">
+        <b data-i18n="fo.f1.t">Background</b>
+        <ul class="duty-list" data-i18n-html="fo.f1.d">
+          <li><b>Education</b> — B.S. in Computer Science, KAIST (1990–1997); M.S. in Computer Engineering, Seoul National University (2001–2004)</li>
+          <li><b>Overseas</b> — two years and six months on site in California (AIO Corporation)</li>
+          <li><b>Leadership</b> — CTO or technical director at six organizations, most recently EY Hanyoung, Orientum, and Wizdom</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stack fade">
+      <div class="stack-h" data-i18n="fo.st.t">Tech stack</div>
+      <dl>
+        <dt data-i18n="fo.st.l1">Languages</dt><dd>C, C++, Python, TypeScript · JavaScript, Java, Solidity, C#, SQL, Shell <span data-i18n="fo.st.legacy">(earlier: Pro*C, COBOL, Perl)</span></dd>
+        <dt data-i18n="fo.st.l2">Systems</dt><dd data-i18n="fo.st.d2">Linux / Unix kernels, device drivers, pSOS RTOS, serial communication, process control, board bring-up</dd>
+        <dt data-i18n="fo.st.l3">Hardware debugging</dt><dd data-i18n="fo.st.d3">Logic analyzer, oscilloscope, function generator, BDM</dd>
+        <dt data-i18n="fo.st.l4">Protocols &amp; graphics</dt><dd>MAVLink v2, WebGL2 · WebGPU, Web AR, Unity WebGL</dd>
+        <dt data-i18n="fo.st.l5">Quantum</dt><dd>Qiskit, PennyLane, Qrisp, Perceval, CUDA-Q · IBM, IQM, IonQ · H100 / GB10</dd>
+        <dt data-i18n="fo.st.l6">Infrastructure</dt><dd>Cloudflare Pages · Workers · D1 · Tunnel, GitHub Actions, launchd</dd>
+        <dt data-i18n="fo.st.l7">AI tools</dt><dd data-i18n="fo.st.d7">AI coding agents (Claude Code and others)</dd>
+      </dl>
     </div>
   </div>
 </section>
@@ -185,7 +207,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           <tr>
             <td class="mono">1997.11–2000.09<span class="dur" data-i18n="fo.e3.dur">(2 yr 11 mo.)</span></td>
             <td class="role"><span class="badge eng" data-i18n="fo.tier.eng">Engineer</span><br><span data-i18n="fo.e3.role">AIO Corporation / AIO Korea — Software Team Lead</span></td>
-            <td><ul class="duty-list" data-i18n-html="fo.e3.duties"><li>Control software, semiconductor wafer equipment (Visual C++/Windows NT)</li><li>Serial I/O device drivers for embedded SBCs</li><li>8-bit to 32-bit control-system upgrade on pSOS RTOS</li><li>Based in California and Icheon, Korea</li></ul></td>
+            <td><ul class="duty-list" data-i18n-html="fo.e3.duties"><li>Control software, semiconductor wafer equipment (Visual C++/Windows NT)</li><li>Serial I/O drivers (RS-232/422/485) for embedded SBCs — robot arm, pump, temperature and exhaust controllers; digital I/O for optical and magnetic sensors</li><li>Control-signal analysis with oscilloscope and logic analyzer to replace another vendor's control system (reverse engineering)</li><li>8-bit to 32-bit control-system upgrade on pSOS RTOS</li><li>Based in California and Icheon, Korea</li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -233,15 +255,13 @@ const _L = {
   en:{
     "nav.services":"Portfolio","nav.company":"Company","nav.ideas":"Bring an idea",
 
-    "fo.kicker":"Founder",
+    "fo.kicker":"Systems software engineer · Founder",
     "fo.h1":"Career summary",
-    "fo.lead":"Systems engineer and technical leader since 1997. Operating systems and security first, then financial, mobility, and blockchain platforms and quantum computing middleware; now building and running 16 live services solo with AI coding agents.",
+    "fo.lead":"Systems software engineer writing code since 1997. Started in equipment control, kernels, and device drivers; went on to a core-banking framework, security, blockchain, and quantum computing middleware. Now designing, building, and running 16 live services solo with AI coding agents.",
 
     "fo.tier.founder":"Founder","fo.tier.exec":"Executive","fo.tier.mgmt":"Management","fo.tier.eng":"Engineer",
 
     "fo.sum.tag":"Summary","fo.sum.h2":_yrs+" years in, one track",
-    "fo.f1.t":"Education","fo.f1.d":"B.S. in Computer Science, KAIST (1990–1997). M.S. in Computer Engineering, Seoul National University (2001–2004).",
-    "fo.f2.t":"Leadership","fo.f2.d":"CTO or technical director at six organizations, most recently EY Hanyoung, Orientum, and Wizdom.",
     "fo.f3.t":"Range","fo.f3.d":"<li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li><li><b>Operating systems</b> — kernel modules, device drivers, Samsung mobile platforms (bada, Tizen)</li><li><b>Banking</b> — ProFrame, a C-based core-banking framework (Shinhan Bank next-gen), core-banking downsizing</li><li><b>Mobility</b> — O2O mobility platform</li><li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms, an on-chain raffle (BOR, own service)</li><li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li><li><b>AI-assisted development &amp; operations</b> — 16 services built solo with AI coding agents, all in live operation</li>",
 
     "fo.rec.tag":"Career","fo.rec.h2":"Full history",
@@ -290,15 +310,22 @@ const _L = {
   ko:{
     "nav.services":"포트폴리오","nav.company":"회사","nav.ideas":"제안",
 
-    "fo.kicker":"대표",
+    "fo.kicker":"시스템 소프트웨어 엔지니어 · 대표",
     "fo.h1":"경력 요약",
-    "fo.lead":"1997년부터 시스템 엔지니어 겸 기술 리더. 운영체제·보안에서 출발, 금융·모빌리티·블록체인 플랫폼과 양자 컴퓨팅 미들웨어를 거쳐 현재 AI 코딩 에이전트 기반으로 서비스 16종 1인 개발·상시 운영 중.",
+    "fo.lead":"1997년부터 직접 코드를 짜는 시스템 소프트웨어 엔지니어. 장비 제어·커널·디바이스 드라이버에서 출발, 코어뱅킹 프레임워크·보안·블록체인·양자 컴퓨팅 미들웨어로 확장. 현재 AI 코딩 에이전트 기반으로 서비스 16종 1인 설계·구현·상시 운영 중.",
 
     "fo.tier.founder":"대표","fo.tier.exec":"임원","fo.tier.mgmt":"운영관리","fo.tier.eng":"엔지니어",
 
     "fo.sum.tag":"요약","fo.sum.h2":_yrs+"년째, 하나의 트랙",
-    "fo.f1.t":"학력","fo.f1.d":"KAIST 전산학 학사(1990–1997). 서울대학교 컴퓨터공학 석사(2001–2004).",
-    "fo.f2.t":"기술 리더십","fo.f2.d":"여섯 개 조직에서 CTO 또는 기술총괄. 가장 최근은 EY한영, 오리엔텀, 위즈돔.",
+    "fo.hx.t":"직접 개발",
+    "fo.hx.d":"<li><b>장비 제어·실시간</b> — 반도체 자동화 장비: 로봇 암·펌프·온도 제어기 직렬 통신(RS-232/422/485) I/O 드라이버, 실시간 OS(pSOS) 기반 제어 시스템 업그레이드</li><li><b>커널·드라이버</b> — 임베디드 OS(XScale/ARM)·서버 OS(SMP) 커널, 리눅스 감사 시스템(LxBSM) 시스템콜 가로채기 드라이버, 리눅스 보드 이식(MPC8260·부트로더·플래시)</li><li><b>금융 프레임워크</b> — C 기반 코어뱅킹 프레임워크 ProFrame(신한은행 차세대)</li><li><b>현재(2026–)</b> — 서비스 16종 1인 설계·구현: 양자 미들웨어, 스마트 컨트랙트, 거래소·쇼핑몰, 안드로이드 수집 앱, MAVLink v2 드론 관제 시뮬레이터, 온디바이스 자세 추론</li>",
+    "fo.f1.t":"배경",
+    "fo.f1.d":"<li><b>학력</b> — KAIST 전산학 학사(1990–1997), 서울대학교 컴퓨터공학 석사(2001–2004)</li><li><b>해외</b> — 미국 캘리포니아 현지 근무 2년 6개월(AIO Corporation)</li><li><b>리더십</b> — 여섯 개 조직 CTO 또는 기술총괄, 가장 최근은 EY한영·오리엔텀·위즈돔</li>",
+    "fo.st.t":"기술 스택","fo.st.l1":"언어","fo.st.legacy":"(이전: Pro*C, COBOL, Perl)",
+    "fo.st.l2":"시스템","fo.st.d2":"리눅스·유닉스 커널, 디바이스 드라이버, pSOS 실시간 OS, 직렬 통신, 공정 제어, 보드 이식",
+    "fo.st.l3":"하드웨어 디버깅","fo.st.d3":"로직 분석기, 오실로스코프, 함수 발생기, BDM",
+    "fo.st.l4":"프로토콜·그래픽","fo.st.l5":"양자","fo.st.l6":"인프라",
+    "fo.st.l7":"AI 도구","fo.st.d7":"AI 코딩 에이전트(Claude Code 등)",
     "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 커널 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼(bada·타이젠)</li><li><b>금융</b> — C 기반 코어뱅킹 프레임워크 ProFrame(신한은행 차세대), 은행 계정계 다운사이징</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼, 온체인 복권(BOR, 자체 서비스)</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li><li><b>AI 기반 개발·운영</b> — AI 코딩 에이전트로 서비스 16종 1인 개발, 현재 상시 운영 중</li>",
 
     "fo.rec.tag":"경력","fo.rec.h2":"전체 이력",
@@ -349,7 +376,7 @@ const _L = {
     "fo.e6.duties":"<li>리눅스 2.4 MPC8260 내장형 보드 이식 — VPN 라우터</li><li>IPSec 지원 FreeS/WAN 이식</li><li>BDM 툴 플래시 이미지 버닝·디버깅, 부트로더 플래시 섹터 어드레싱 문제 해결</li><li>제한된 메모리 용량에 맞춘 리눅스 다운사이징 최적화</li>",
     "fo.e3.role":"AIO Corporation / AIO 코리아 — 소프트웨어 팀장",
     "fo.e3.dur":"(2년 11개월)",
-    "fo.e3.duties":"<li>반도체 웨이퍼 처리장비 제어 SW(Visual C++/Windows NT)</li><li>임베디드 SBC 직렬 I/O 디바이스 드라이버</li><li>pSOS 기반 제어시스템 8비트→32비트 업그레이드</li><li>미국 캘리포니아·경기 이천 근무</li>",
+    "fo.e3.duties":"<li>반도체 웨이퍼 처리장비 제어 SW(Visual C++/Windows NT)</li><li>임베디드 SBC 직렬 통신(RS-232/422/485) I/O 드라이버 — 로봇 암·펌프·온도·배기 제어기, 광학·자기 센서 디지털 I/O</li><li>오실로스코프·로직 분석기로 제어 신호 분석, 타사 장비 제어 시스템 대체(역공학)</li><li>pSOS 기반 제어시스템 8비트→32비트 업그레이드</li><li>미국 캘리포니아·경기 이천 근무</li>",
 
     "fo.cert.tag":"자격·수상","fo.cert.h2":"자격·수상·기고",
     "fo.c1":"CISSP, 국제공인정보시스템보안전문가(2001년 취득, 현재 만료)",
