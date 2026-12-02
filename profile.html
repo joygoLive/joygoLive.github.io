@@ -135,7 +135,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
         </thead>
         <tbody>
           <tr>
-            <td class="mono">2026.08–<span data-i18n="fo.now">present</span><span class="dur" data-i18n="fo.r0.dur">(5 mo.)</span></td>
+            <td class="mono">2026.08–<span data-i18n="fo.now">present</span></td>
             <td class="role"><span class="badge live" data-i18n="fo.tier.founder">Founder</span><br><span data-i18n="fo.r0.role">joygoLive — Founder (solo build &amp; operations)</span></td>
             <td><ul class="duty-list" data-i18n-html="fo.r0.duties"><li>Solo build and operations with AI coding agents (Claude Code and others) — planning, development and deployment through day-to-day operations and incident response</li><li>17 services in live operation, each on its own joygolive.com domain (10 beta · 2 testnet · 4 demo · 1 in development)<ul class="svc-list"><li><b>UQH</b><span>Vendor-neutral quantum computing middleware — nine SDKs and eight hardware vendors through one pipeline</span></li><li><b>AMC</b><span>Real-time exercise-form coaching from one phone camera — on-device inference, joint-angle rules</span></li><li><b>BOR</b><span>On-chain raffle returning 90% of ticket sales — fee fixed in the contract, drand beacon verified on-chain <i>testnet</i></span></li><li><b>WCP</b><span>Measures what a device actually exposes to the web by invoking each capability in the browser</span></li><li><b>LOCI</b><span>Method-of-loci 3D memory training — testbed for five rendering runtimes with on-device measurement <i>in development</i></span></li><li><b>BCON</b><span>Wireless-environment weaknesses nearby, a risk score per place, and the fix for each — receive-only collection</span></li><li><b>MP</b><span>Music broadcast with an AI DJ — requests and stories scheduled, every listener on the same song at the same point</span></li><li><b>CUE</b><span>Opponent matching among people in the same venue — on-site QR as proof of presence, paired per round</span></li><li><b>WAR</b><span>Web AR from a link — world tracking, image targets, face tracking; every frame stays on the device</span></li><li><b>POSY</b><span>Flower-arranging and still-life studio in the browser — every flower, vase and set generated in code</span></li><li><b>OMP</b><span>Notification web app per organization — QR sign-up, web push with no per-message fee <i>demo</i></span></li><li><b>JGX</b><span>Order-book exchange core — BTC, ETH and USDT markets with 33 pairs; deposits and withdrawals on Sepolia and Testnet4 <i>testnet</i></span></li><li><b>SHOP</b><span>Multi-vendor mall — storefront, seller centers and operator console; one payment split into per-seller orders <i>demo</i></span></li><li><b>JGM</b><span>Marketplace core — each vertical opened from a config file; double-entry ledger, escrow and dispute mediation</span></li><li><b>DMON</b><span>Multi-aircraft drone ground control — real MAVLink v2, route checked against Korean airspace every 100 m <i>demo</i></span></li><li><b>GRIP</b><span>Six-axis robot arm from natural-language instructions — ROS 2 and ros2_control, C++ driver on the real servo-bus protocol <i>demo</i></span></li><li><b>PICJAM</b><span>Photo, song and a witty line — community votes carry posts through survival gates from 30 days to five years</span></li></ul></li><li>Infrastructure — Cloudflare Pages, Workers, D1; self-hosted servers via Cloudflare Tunnel</li><li>Operations automation — external uptime checks every 5 minutes, Discord incident alerts, self-checks four times a day, daily backups, regression tests</li></ul></td>
           </tr>
@@ -247,10 +247,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
 </footer>
 
 <script>
-// 진행 중인 경력의 기간과 총 연차는 열람 시점 기준으로 계산한다 — 고정값이면 다음 달부터 틀린다
-const _since=(y,m)=>{const n=new Date(),t=(n.getFullYear()-y)*12+(n.getMonth()+1-m)+1,yr=Math.floor(t/12),mo=t%12;
-  return{ko:'('+[yr&&yr+'년',mo&&mo+'개월'].filter(Boolean).join(' ')+')',en:'('+[yr&&yr+' yr',mo&&mo+' mo.'].filter(Boolean).join(' ')+')'};};
-const _r0=_since(2026,8);
+// 진행 중인 행(joygoLive)은 기간을 적지 않는다 — 「2026.08–현재」만으로 충분하고, 개월 수는 볼 때마다 달라진다.
 const _L = {
   en:{
     "nav.services":"Portfolio","nav.company":"Company","nav.ideas":"Bring an idea",
@@ -269,7 +266,6 @@ const _L = {
 
     "fo.now":"present",
     "fo.r0.role":"joygoLive — Founder (solo build & operations)",
-    "fo.r0.dur":_r0.en,
     "fo.r1.role":"EY Hanyoung — CTO (part-time)",
     "fo.r1.dur":"(4 mo.)",
     "fo.r2.role":"Orientum, Quantum Computing Lab — Technical Director",
@@ -333,7 +329,6 @@ const _L = {
 
     "fo.now":"현재",
     "fo.r0.role":"joygoLive — 대표(1인 개발·운영)",
-    "fo.r0.dur":_r0.ko,
     "fo.r0.duties":"<li>AI 코딩 에이전트(Claude Code 등) 기반 1인 개발·운영 — 기획·개발·배포부터 상시 운영·장애 대응까지 전 과정</li><li>서비스 17종 상시 운영 중, 서비스별 joygolive.com 전용 도메인(베타 10·테스트넷 2·시연 4·개발 중 1)<ul class=\"svc-list\"><li><b>UQH</b><span>벤더 중립 양자 컴퓨팅 미들웨어 — SDK 9종·하드웨어 벤더 8곳을 하나의 파이프라인으로</span></li><li><b>AMC</b><span>폰 카메라 하나로 실시간 운동 자세 코칭 — 온디바이스 추론, 관절 각도 규칙 기반</span></li><li><b>BOR</b><span>판매액 90%를 상금으로 돌려주는 온체인 복권 — 수수료는 컨트랙트 상수, drand 비콘 온체인 검증 <i>테스트넷</i></span></li><li><b>WCP</b><span>기기가 웹에 실제로 여는 기능을 브라우저에서 직접 실행해 측정</span></li><li><b>LOCI</b><span>장소법 3D 기억 훈련 — 렌더 런타임 5종·기기 실측 테스트베드 <i>개발 중</i></span></li><li><b>BCON</b><span>주변 무선 환경 취약점 식별, 장소별 위험 점수와 항목별 조치 안내 — 수신 전용 수집</span></li><li><b>MP</b><span>AI DJ 음악 방송 — 신청곡·사연 편성, 접속자 전원 같은 곡·같은 지점 동시 재생</span></li><li><b>CUE</b><span>같은 공간에 있는 사람끼리 상대 매칭 — 현장 QR로 출석 증명, 라운드 단위 일괄 매칭</span></li><li><b>WAR</b><span>링크 하나로 열리는 웹 AR — 월드 트래킹·이미지 타깃·얼굴 추적, 영상은 기기 밖으로 안 나감</span></li><li><b>POSY</b><span>브라우저 꽃꽂이·정물 촬영 스튜디오 — 꽃·화병·무대 전부 코드로 생성</span></li><li><b>OMP</b><span>기관별 전용 알림 웹앱 — QR 구독, 웹 푸시라 건당 발송비 없음 <i>시연</i></span></li><li><b>JGX</b><span>호가창 방식 거래소 코어 — BTC·ETH·USDT 마켓 33페어, Sepolia·Testnet4 입출금 <i>테스트넷</i></span></li><li><b>SHOP</b><span>멀티벤더 쇼핑몰 — 구매자 스토어·판매자 센터·운영 콘솔, 한 번 결제 후 판매자별 주문 분할 <i>시연</i></span></li><li><b>JGM</b><span>중개 플랫폼 코어 — 설정 파일 하나로 업종 개설, 복식부기 원장·에스크로·분쟁 조정</span></li><li><b>DMON</b><span>다중 기체 드론 관제 콘솔 — 실제 MAVLink v2, 경로 100m 간격 국내 공역 검사 <i>시연</i></span></li><li><b>GRIP</b><span>자연어 지시로 움직이는 6축 로봇 팔 — ROS 2·ros2_control, 실물 서보 버스 규약의 C++ 드라이버 <i>시연</i></span></li><li><b>PICJAM</b><span>사진·노래·한 줄 멘트 조합 — 공감 투표로 30일~5년 생존 관문 통과</span></li></ul></li><li>인프라 — Cloudflare Pages·Workers·D1, Cloudflare Tunnel 기반 자체 서버</li><li>운영 자동화 — 외부 가동 감시(5분 주기), 디스코드 장애 알림, 하루 4회 자체 점검, 일일 백업, 회귀 시험</li>",
     "fo.r1.role":"EY한영 — CTO(파트타임)",
     "fo.r1.duties":"<li>KAT 세무 컴플라이언스 시스템 개발 총괄</li><li>법인세 신고·이전가격 컴플라이언스 모듈 개발</li><li>레거시 오라클/자바 시스템 고도화</li><li>Next.js/PostgreSQL 차세대 시스템 구축</li><li>AI 기반 개발체계·Azure 인프라 구성</li>",
