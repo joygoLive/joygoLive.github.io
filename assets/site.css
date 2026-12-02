@@ -296,6 +296,35 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
 }
 .badge.beta{color:#6d28d9;background:rgba(109,40,217,.08);border-color:rgba(109,40,217,.25)}
 
+/* ── founder / about page ──────────────────────────────────────────────── */
+.stat-row{display:flex;flex-wrap:wrap;margin-top:36px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stat{flex:1;min-width:150px;padding:18px 22px 18px 0;border-left:1px solid var(--border)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-family:var(--font-mono);font-size:25px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
+.stat span{display:block;font-size:12px;color:var(--text-dim);margin-top:5px;line-height:1.4}
+
+.fact .ico{width:22px;height:22px;color:var(--accent);margin-bottom:11px}
+
+.tl-group{margin-top:28px;display:flex;flex-direction:column;gap:24px}
+.tl-item{border-left:2px solid var(--border);padding:1px 0 1px 20px;position:relative}
+.tl-item::before{content:"";position:absolute;left:-5px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.tl-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px}
+.tl-role{font-size:15px;font-weight:700;color:var(--ink)}
+.tl-period{font-family:var(--font-mono);font-size:11.5px;color:var(--text-dim);white-space:nowrap;margin-left:auto}
+.tl-desc{font-size:13.5px;color:var(--text2);line-height:1.6;margin-top:7px;max-width:66ch}
+
+.cred-list{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.cred-item{display:flex;gap:13px;align-items:flex-start}
+.cred-item .ico{width:19px;height:19px;color:var(--accent);flex-shrink:0;margin-top:2px}
+.cred-item span{font-size:13.5px;color:var(--text2);line-height:1.55}
+
+@media(max-width:980px){
+  .stat-row{flex-wrap:wrap}
+  .stat{border-left:0;border-top:1px solid var(--border);flex:1 1 45%;padding:16px 16px 16px 0}
+  .stat:first-child{border-top:0}
+  .tl-period{margin-left:0}
+}
+
 /* ── 아이디어 게시판 ──────────────────────────────────────────────────── */
 .board{margin-top:40px}
 .board-toggle{display:flex;align-items:center;gap:9px;width:100%;background:none;border:0;border-top:1px solid var(--border);padding:16px 2px;cursor:pointer;font-family:var(--font-sans);font-size:14.5px;font-weight:600;color:var(--ink);text-align:left;transition:color .15s}
