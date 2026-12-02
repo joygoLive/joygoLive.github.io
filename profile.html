@@ -74,7 +74,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow" data-i18n="fo.sum.tag">Summary</div>
-      <h2 data-i18n="fo.sum.h2">29 years, one layer</h2>
+      <h2 data-i18n="fo.sum.h2">29 years, one track</h2>
     </div>
     <div class="facts">
       <div class="fact fade">
@@ -87,7 +87,13 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
       </div>
       <div class="fact fade">
         <b data-i18n="fo.f3.t">Range</b>
-        <span data-i18n="fo.f3.d">Embedded OS kernels and device drivers, DB encryption (one registered patent), blockchain platforms, and quantum computing middleware across IBM, IQM, and IonQ hardware.</span>
+        <ul class="duty-list" data-i18n-html="fo.f3.d">
+          <li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li>
+          <li><b>Operating systems</b> — system modules, device drivers, Samsung-facing mobile platforms</li>
+          <li><b>Mobility</b> — O2O mobility platform</li>
+          <li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li>
+          <li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -144,7 +150,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           <tr>
             <td class="mono">2016.05–2018.03</td>
             <td class="role"><span class="badge live" data-i18n="fo.tier.exec">Executive</span><br><span data-i18n="fo.r7.role">Bankware Global, Research Lab — Director</span></td>
-            <td><ul class="duty-list" data-i18n-html="fo.r7.duties"><li>Managed React-Flux front-end development</li><li>PII-encryption SI project</li><li>Filed and registered an encrypted-SQL generation patent</li><li>Blockchain R&amp;D — Bitcoin, Ethereum, Hyperledger</li></ul></td>
+            <td><ul class="duty-list" data-i18n-html="fo.r7.duties"><li>Directed a core-banking framework</li><li>Managed React-Flux front-end development</li><li>PII-encryption SI project</li><li>Filed and registered an encrypted-SQL generation patent</li><li>Blockchain R&amp;D — Bitcoin, Ethereum, Hyperledger</li></ul></td>
           </tr>
           <tr>
             <td class="mono">2014.04–2016.05</td>
@@ -184,10 +190,10 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
         <span data-i18n="fo.c1">CISSP — Certified Information Systems Security Professional (2001; lapsed)</span>
       </div>
       <div class="cred-item fade">
-        <span data-i18n="fo.c2">Patent — Automated generation of encrypted SQL statements using metadata and an enterprise framework (registered)</span>
+        <span data-i18n="fo.c2">Patent — Automated generation of encrypted SQL statements using metadata and an enterprise framework, registered (no. 10-1979320)</span>
       </div>
       <div class="cred-item fade">
-        <span data-i18n="fo.c3">Outstanding Paper Award, Korea Information Security Agency (2002)</span>
+        <span data-i18n="fo.c3">Outstanding Paper Award, Korea Information Security Agency — "LxBSM: Linux Audit System" (2002)</span>
       </div>
     </div>
   </div>
@@ -212,10 +218,10 @@ const _L = {
     "fo.s1":"Career start","fo.s2":"CTO / technical-director roles","fo.s3":"Degrees — KAIST, Seoul National University","fo.s4":"Registered patent",
     "fo.tier.exec":"Executive","fo.tier.mgmt":"Management","fo.tier.eng":"Engineer",
 
-    "fo.sum.tag":"Summary","fo.sum.h2":"29 years, one layer",
+    "fo.sum.tag":"Summary","fo.sum.h2":"29 years, one track",
     "fo.f1.t":"Education","fo.f1.d":"B.S. in Computer Science, KAIST (1990–1997). M.S. in Computer Engineering, Seoul National University (2001–2004).",
     "fo.f2.t":"Leadership","fo.f2.d":"CTO or technical director at eight organizations, most recently EY Hanyoung, Orientum, Wemade's mainnet unit, and Wizdom.",
-    "fo.f3.t":"Range","fo.f3.d":"Embedded OS kernels and device drivers, DB encryption (one registered patent), blockchain platforms, and quantum computing middleware across IBM, IQM, and IonQ hardware.",
+    "fo.f3.t":"Range","fo.f3.d":"<li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li><li><b>Operating systems</b> — system modules, device drivers, Samsung-facing mobile platforms</li><li><b>Mobility</b> — O2O mobility platform</li><li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li><li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>",
 
     "fo.rec.tag":"Career","fo.rec.h2":"Full history",
     "fo.th.period":"Period","fo.th.role":"Organization · Role","fo.th.duties":"Key duties",
@@ -227,6 +233,7 @@ const _L = {
     "fo.r5.role":"Wizdom, Development Division — CTO",
     "fo.r6.role":"Xinco, Research Lab — CTO",
     "fo.r7.role":"Bankware Global, Research Lab — Director",
+    "fo.r7.duties":"<li>Directed a core-banking framework</li><li>Managed React-Flux front-end development</li><li>PII-encryption SI project</li><li>Filed and registered an encrypted-SQL generation patent</li><li>Blockchain R&amp;D — Bitcoin, Ethereum, Hyperledger</li>",
     "fo.r8.role":"KLMatrix, Research Lab — Director",
     "fo.e1.role":"S-Core / TmaxSoft, Core Lab — Lab Head",
     "fo.e2.role":"Ingen — Senior Researcher",
@@ -234,8 +241,8 @@ const _L = {
 
     "fo.cert.tag":"Credentials","fo.cert.h2":"Certifications & recognition",
     "fo.c1":"CISSP — Certified Information Systems Security Professional (2001; lapsed)",
-    "fo.c2":"Patent — Automated generation of encrypted SQL statements using metadata and an enterprise framework (registered)",
-    "fo.c3":"Outstanding Paper Award, Korea Information Security Agency (2002)",
+    "fo.c2":"Patent — Automated generation of encrypted SQL statements using metadata and an enterprise framework, registered (no. 10-1979320)",
+    "fo.c3":"Outstanding Paper Award, Korea Information Security Agency — \"LxBSM: Linux Audit System\" (2002)",
 
     "ft.copy":"© 2026 joygoLive. All rights reserved."
   },
@@ -249,10 +256,10 @@ const _L = {
     "fo.s1":"경력 시작","fo.s2":"CTO·기술총괄 역임","fo.s3":"학위 — KAIST, 서울대학교","fo.s4":"등록 특허",
     "fo.tier.exec":"임원","fo.tier.mgmt":"운영관리","fo.tier.eng":"엔지니어",
 
-    "fo.sum.tag":"요약","fo.sum.h2":"29년, 하나의 층위",
+    "fo.sum.tag":"요약","fo.sum.h2":"29년, 하나의 트랙",
     "fo.f1.t":"학력","fo.f1.d":"KAIST 전산학 학사(1990–1997). 서울대학교 컴퓨터공학 석사(2001–2004).",
     "fo.f2.t":"기술 리더십","fo.f2.d":"여덟 개 조직에서 CTO 또는 기술총괄. 가장 최근은 EY한영, 오리엔텀, 위메이드 메인넷 조직, 위즈돔.",
-    "fo.f3.t":"영역","fo.f3.d":"임베디드 OS 커널과 디바이스 드라이버, DB 암호화(등록 특허 1건), 블록체인 플랫폼, IBM·IQM·IonQ 하드웨어 양자 컴퓨팅 미들웨어.",
+    "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 시스템 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li>",
 
     "fo.rec.tag":"경력","fo.rec.h2":"전체 이력",
     "fo.th.period":"기간","fo.th.role":"조직·역할","fo.th.duties":"주요 업무",
@@ -270,7 +277,7 @@ const _L = {
     "fo.r6.role":"싱코 연구소 — 상무(CTO)",
     "fo.r6.duties":"<li>자체 ICO 플랫폼(Python/Django) 기획·개발 총괄</li><li>ICO 참여 사이트(Node.js/React)·외주 거래소(Ruby on Rails)</li><li>도커 기반 서비스 인프라 구축</li><li>블록체인 연구소장 겸임</li>",
     "fo.r7.role":"뱅크웨어 글로벌 연구소 — 상무",
-    "fo.r7.duties":"<li>React-Flux 프런트엔드 개발 관리</li><li>개인정보 암호화 SI 프로젝트</li><li>암호화 SQL 자동생성 기술 특허 출원·등록</li><li>블록체인 R&amp;D(비트코인·이더리움·하이퍼레저)</li>",
+    "fo.r7.duties":"<li>코어뱅킹 프레임워크 개발 총괄</li><li>React-Flux 프런트엔드 개발 관리</li><li>개인정보 암호화 SI 프로젝트</li><li>암호화 SQL 자동생성 기술 특허 출원·등록</li><li>블록체인 R&amp;D(비트코인·이더리움·하이퍼레저)</li>",
     "fo.r8.role":"KLMatrix 연구소 — 연구소장",
     "fo.r8.duties":"<li>DB 암호화 솔루션(EdgeDB V3) 개발 총괄</li><li>오라클·MSSQL·알티베이스·티베로 등 다중 DB 지원</li><li>제1금융권 대상 칼럼 암호화 모듈</li><li>국가 인증(ARIA/SEED) 대응</li>",
     "fo.e1.role":"S-Core / 티맥스소프트 코어연구소 — 연구소장",
@@ -282,8 +289,8 @@ const _L = {
 
     "fo.cert.tag":"자격·수상","fo.cert.h2":"자격 및 수상",
     "fo.c1":"CISSP, 국제공인정보시스템보안전문가(2001년 취득, 현재 만료)",
-    "fo.c2":"특허 — 메타정보·엔터프라이즈 프레임워크 기반 암호화 SQL 자동생성 기법(등록)",
-    "fo.c3":"정보보호진흥원 우수논문 장려상(2002)",
+    "fo.c2":"특허 — 메타정보·엔터프라이즈 프레임워크 기반 암호화 SQL 자동생성 기법, 등록(제10-1979320호)",
+    "fo.c3":"정보보호진흥원 우수논문 장려상 — \"LxBSM: Linux Audit System\"(2002)",
 
     "ft.copy":"© 2026 joygoLive. All rights reserved."
   }
