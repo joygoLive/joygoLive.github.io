@@ -325,6 +325,12 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
 .duty-list{list-style:none;display:flex;flex-direction:column;gap:5px;min-width:260px}
 .duty-list li{position:relative;padding-left:13px;font-size:13px;color:var(--text2);line-height:1.5}
 .duty-list li::before{content:"·";position:absolute;left:0;color:var(--accent);font-weight:700}
+/* 진행 중 행 안의 서비스별 한 줄 목록 — 코드 칸을 고정 폭으로 맞춰 열처럼 읽히게 */
+.duty-list .svc-list{list-style:none;display:flex;flex-direction:column;gap:4px;margin:8px 0 2px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2)}
+.duty-list .svc-list li{display:grid;grid-template-columns:58px 1fr;gap:10px;padding-left:0;font-size:12.5px;line-height:1.5}
+.duty-list .svc-list li::before{content:none}
+.duty-list .svc-list b{font-family:var(--font-mono);font-size:11px;font-weight:600;color:var(--ink);padding-top:1px}
+.duty-list .svc-list i{font-style:normal;font-family:var(--font-mono);font-size:10px;color:var(--text-dim);border:1px solid var(--border);border-radius:4px;padding:0 5px;margin-left:4px;white-space:nowrap}
 .fact .duty-list{margin-top:7px;min-width:0;gap:7px}
 .fact .duty-list li{font-size:13.5px;line-height:1.58}
 .fact .duty-list b{display:inline;font-size:inherit;font-weight:600;color:var(--ink);margin:0}
@@ -345,6 +351,8 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
   .career-tbl tr:hover td{background:inherit}
   .career-tbl tr:hover td.mono{background:var(--surface-2)}
   .duty-list{min-width:0}
+  .duty-list .svc-list{padding:8px 10px;margin-left:-13px}
+  .duty-list .svc-list li{grid-template-columns:50px 1fr;gap:6px}
 }
 
 @media(max-width:980px){
