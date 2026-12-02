@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>joygoLive — Service incubation lab</title>
-<meta name="description" content="joygoLive is a service incubation lab: quantum middleware, motion coaching, an on-chain raffle, web measurement, memory training, wireless environment checks, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange, a multi-vendor shop, a marketplace core with three verticals, a drone operations console, venue-by-venue food and song pairings. Built here, run here." />
+<meta name="description" content="joygoLive is a service incubation lab: quantum middleware, motion coaching, an on-chain raffle, web measurement, memory training, wireless environment checks, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange, a multi-vendor shop, a marketplace core with three verticals, a drone operations console, a robot arm driven by natural-language instructions, witty photo, song and line pairings. Built here, run here." />
 <meta property="og:title" content="joygoLive — Service incubation lab" />
-<meta property="og:description" content="Quantum infrastructure, motion coaching, an on-chain raffle, web measurement, memory training, wireless environment checks, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange, a multi-vendor shop, a marketplace core with three verticals, a drone operations console, venue-by-venue food and song pairings. Unrelated fields, all built here and already running." />
+<meta property="og:description" content="Quantum infrastructure, motion coaching, an on-chain raffle, web measurement, memory training, wireless environment checks, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange, a multi-vendor shop, a marketplace core with three verticals, a drone operations console, a robot arm driven by natural-language instructions, witty photo, song and line pairings. Unrelated fields, all built here and already running." />
 <meta property="og:type" content="website" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
 <meta name="theme-color" id="themeColor" content="#ffffff" />
@@ -76,7 +76,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
     <div class="sec-head">
       <div class="eyebrow" data-i18n="svc.tag">Portfolio</div>
       <h2 data-i18n="svc.h2">What has shipped so far</h2>
-      <p class="lead" data-i18n="svc.lead">Quantum infrastructure, exercise coaching, an on-chain raffle, web measurement, a wireless environment check, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange on testnets, a multi-vendor shopping mall, a marketplace core with three verticals, a drone operations console, food and song pairings per venue, and one still being built: a memory-training room. Unrelated fields, all in production. Each was built and is operated in-house, neither licensed nor resold.</p>
+      <p class="lead" data-i18n="svc.lead">Quantum infrastructure, exercise coaching, an on-chain raffle, web measurement, a wireless environment check, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange on testnets, a multi-vendor shopping mall, a marketplace core with three verticals, a drone operations console, a robot arm driven by natural-language instructions, witty photo, song and line pairings, and one still being built: a memory-training room. Unrelated fields, all in production. Each was built and is operated in-house, neither licensed nor resold.</p>
     </div>
 
     <div class="svc-grid">
@@ -367,6 +367,25 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
         </div>
       </a>
 
+      <!-- GRIP -->
+      <a class="svc-card fade" href="grip/">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 21h10"/><path d="M5.5 21v-2.6h6V21"/><path d="M8.5 18.4 7 11.2l7.4-4.4"/><circle cx="7" cy="11.2" r="1.5"/><circle cx="14.4" cy="6.8" r="1.5"/><path d="m15.7 7.6 2.9 2.2"/><path d="m18.6 9.8 1.9-1.6M18.6 9.8l.5 2.4"/></svg>
+        <div class="svc-head">
+          <h3>GRIP</h3>
+          <span class="badge dev" data-i18n="svc.b.demo">Demo</span>
+        </div>
+        <span class="svc-full" data-i18n="svc.grip.full">Grounded Robot Instruction Pipeline · Robot manipulation</span>
+        <p data-i18n="svc.grip.d">A robot arm that takes instructions in plain language. A sentence is broken into steps, every step is checked for reach before the arm moves, and the six-axis arm runs on ROS 2 through its own servo-bus driver. The arm is simulated; the bus protocol and the control stack are not.</p>
+        <ul class="svc-points">
+          <li data-i18n="svc.grip.1">A C++ ros2_control driver on the real servo protocol, so connecting the arm removes only the simulator</li>
+          <li data-i18n="svc.grip.2">Fixed phrasings go through rules; only sentences the rules cannot parse reach a language model, under daily caps</li>
+          <li data-i18n="svc.grip.3">Interpretation, planning and execution shown as they run, with each joint's target against its actual position</li>
+        </ul>
+        <div class="svc-foot">
+          <span class="svc-go"><span data-i18n="svc.more">Read more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+
       <!-- PICJAM(옛 YUMJAM) -->
       <a class="svc-card fade" href="picjam/">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 17.5V6l10-2v9.5"/><circle cx="6.5" cy="17.5" r="2.5"/><path d="M15.5 13.5a3 3 0 0 0 6 0"/><path d="M18.5 16.5V20"/></svg>
@@ -470,7 +489,7 @@ const _L = {
     "hero.byline":"<b class=\"t-joy\">joy</b>, realized when it <b class=\"t-go\">go</b>es <b class=\"t-live\">Live</b>.",
 
     "svc.tag":"Portfolio","svc.h2":"What has shipped so far",
-    "svc.lead":"Quantum infrastructure, exercise coaching, an on-chain raffle, web measurement, a wireless environment check, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange on testnets, a multi-vendor shopping mall, a marketplace core with three verticals, a drone operations console, food and song pairings per venue, and one still being built: a memory-training room. Unrelated fields, all in production. Each was built and is operated in-house, neither licensed nor resold.",
+    "svc.lead":"Quantum infrastructure, exercise coaching, an on-chain raffle, web measurement, a wireless environment check, shared listening with an AI DJ, in-venue matching, web AR, a still-life studio, notifications per organization, an order-book exchange on testnets, a multi-vendor shopping mall, a marketplace core with three verticals, a drone operations console, a robot arm driven by natural-language instructions, witty photo, song and line pairings, and one still being built: a memory-training room. Unrelated fields, all in production. Each was built and is operated in-house, neither licensed nor resold.",
     "svc.more":"Read more","svc.b.beta":"Beta","svc.b.dev":"In development","svc.b.test":"Testnet","svc.b.demo":"Demo",
 
     "svc.uqh.full":"Universal Quantum Hub · Quantum computing",
@@ -553,6 +572,11 @@ const _L = {
     "svc.dmon.1":"Real MAVLink v2 throughout, so connecting an aircraft removes the simulator and leaves the console",
     "svc.dmon.2":"Geofence uploaded to the aircraft — it stops itself, with no dependence on the link",
     "svc.dmon.3":"Route checked every 100m against control and prohibited zones, with the requirements per aircraft",
+    "svc.grip.full":"Grounded Robot Instruction Pipeline · Robot manipulation",
+    "svc.grip.d":"A robot arm that takes instructions in plain language. A sentence is broken into steps, every step is checked for reach before the arm moves, and the six-axis arm runs on ROS 2 through its own servo-bus driver. The arm is simulated; the bus protocol and the control stack are not.",
+    "svc.grip.1":"A C++ ros2_control driver on the real servo protocol, so connecting the arm removes only the simulator",
+    "svc.grip.2":"Fixed phrasings go through rules; only sentences the rules cannot parse reach a language model, under daily caps",
+    "svc.grip.3":"Interpretation, planning and execution shown as they run, with each joint's target against its actual position",
     "svc.picjam.full":"A witty mix of photo, song and line",
     "svc.picjam.d":"See it (a photo), hear it (a song), say it (a witty line). Many people vote, and only the lines others agree with pass survival gates from 30 days to five years; five years makes the hall of fame.",
     "svc.picjam.1":"Reactions as a vote, with wit counting double: wit 1, agree 0.5, not so sure −0.5",
@@ -584,7 +608,7 @@ const _L = {
     "hero.byline":"<b class=\"t-joy\">joy</b>, realized when it <b class=\"t-go\">go</b>es <b class=\"t-live\">Live</b>.",
 
     "svc.tag":"포트폴리오","svc.h2":"지금까지 출시한 것",
-    "svc.lead":"양자 인프라, 운동 코칭, 온체인 복권, 웹 실측, 무선 환경 점검, 동시 청취, 같은 공간 매칭, 웹 AR, 정물 스튜디오, 기관별 알림, 테스트넷 호가창 거래소, 멀티벤더 쇼핑몰, 업종 셋의 중개 플랫폼 코어, 드론 관제 콘솔, 가게별 음식 × 음악 페어링, 그리고 개발 중인 하나: 기억 훈련. 서로 무관한 분야이며 전부 실제 운영 중인 서비스입니다. 각각 직접 개발하고 직접 운영합니다. 라이선스 도입도 재판매도 없습니다.",
+    "svc.lead":"양자 인프라, 운동 코칭, 온체인 복권, 웹 실측, 무선 환경 점검, 동시 청취, 같은 공간 매칭, 웹 AR, 정물 스튜디오, 기관별 알림, 테스트넷 호가창 거래소, 멀티벤더 쇼핑몰, 업종 셋의 중개 플랫폼 코어, 드론 관제 콘솔, 자연어 지시 로봇 팔, 위트 있는 사진·노래·멘트 조합, 그리고 개발 중인 하나: 기억 훈련. 서로 무관한 분야이며 전부 실제 운영 중인 서비스입니다. 각각 직접 개발하고 직접 운영합니다. 라이선스 도입도 재판매도 없습니다.",
     "svc.more":"자세히 보기","svc.b.beta":"베타","svc.b.dev":"개발 중","svc.b.test":"테스트넷","svc.b.demo":"시연",
 
     "svc.uqh.full":"Universal Quantum Hub · 양자컴퓨팅",
@@ -667,6 +691,11 @@ const _L = {
     "svc.dmon.1":"전 구간 MAVLink v2 — 실기체를 붙이면 시뮬만 빠지고 콘솔은 그대로",
     "svc.dmon.2":"지오펜스를 기체에 올려 기체가 스스로 멈춤. 링크에 기대지 않음",
     "svc.dmon.3":"경로 100m 간격으로 관제권·금지구역 대조, 기체별 준비 사항까지",
+    "svc.grip.full":"Grounded Robot Instruction Pipeline · 로봇 매니퓰레이션",
+    "svc.grip.d":"자연어 지시로 움직이는 로봇 팔입니다. 문장을 동작 단계로 풀고, 팔이 움직이기 전에 모든 단계의 도달 가능 여부를 검증하며, 6축 팔을 ROS 2 위에서 직접 구현한 서보 버스 드라이버로 구동합니다. 팔은 모의이고, 버스 규약과 제어 스택은 실물입니다.",
+    "svc.grip.1":"실물 서보 규약으로 직접 구현한 C++ ros2_control 드라이버 — 팔을 붙이면 시뮬레이터만 빠짐",
+    "svc.grip.2":"정해진 표현은 규칙으로, 규칙이 못 푼 문장만 언어 모델로. 일일 호출·비용 상한",
+    "svc.grip.3":"해석·계획·실행 단계와 관절별 목표값 대 실제값을 실시간 표시",
     "svc.picjam.full":"위트 있는 사진 · 노래 · 멘트 조합",
     "svc.picjam.d":"보고(사진) · 듣고(노래) · 멘트하고(위트 한 줄). 다수의 투표로 공감받은 멘트만 30일부터 5년까지 생존 관문을 넘어 남습니다. 5년을 버티면 명예의 전당입니다.",
     "svc.picjam.1":"반응 투표, 위트는 두 배: 위트 1 · 공감 0.5 · 글쎄 −0.5",
