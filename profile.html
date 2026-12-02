@@ -83,7 +83,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
         <b data-i18n="fo.f3.t">Range</b>
         <ul class="duty-list" data-i18n-html="fo.f3.d">
           <li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li>
-          <li><b>Operating systems</b> — system modules, device drivers, Samsung mobile platforms (bada, Tizen)</li>
+          <li><b>Operating systems</b> — kernel modules, device drivers, Samsung mobile platforms (bada, Tizen)</li>
           <li><b>Mobility</b> — O2O mobility platform</li>
           <li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li>
           <li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>
@@ -169,7 +169,12 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           <tr>
             <td class="mono">2000.10–2003.03<span class="dur" data-i18n="fo.e2.dur">(2 yr 6 mo.)</span></td>
             <td class="role"><span class="badge eng" data-i18n="fo.tier.eng">Engineer</span><br><span data-i18n="fo.e2.role">Ingen — Senior Researcher</span></td>
-            <td><ul class="duty-list" data-i18n-html="fo.e2.duties"><li>Host-based intrusion detection, RBAC, DAC/MAC research</li><li>Linux audit system (LxBSM) — syscall-intercepting device driver</li><li>Embedded Linux port to an MPC8260 VPN router (Aicom)</li><li>Overseas technical presentations — Singapore, Malaysia, Japan</li></ul></td>
+            <td><ul class="duty-list" data-i18n-html="fo.e2.duties"><li>Host-based intrusion detection, RBAC, DAC/MAC research</li><li>Linux audit system (LxBSM) — syscall-intercepting device driver</li><li>ACL/label test modules on commercial Unix (Solaris, HP-UX, AIX)</li><li>Overseas technical presentations — Singapore, Malaysia, Japan</li></ul></td>
+          </tr>
+          <tr>
+            <td class="mono">2000.10–2001.06<span class="dur" data-i18n="fo.e6.dur">(9 mo.)</span></td>
+            <td class="role"><span class="badge eng" data-i18n="fo.tier.eng">Engineer</span><br><span data-i18n="fo.e6.role">Aicom — Part-time Engineer</span></td>
+            <td><ul class="duty-list" data-i18n-html="fo.e6.duties"><li>Ported Linux 2.4 to an MPC8260 embedded board — VPN router</li><li>Ported FreeS/WAN for IPsec support</li><li>Flash image burning and debugging with BDM tools, bootloader flash-sector addressing fix</li><li>Downsized Linux to run within limited memory</li></ul></td>
           </tr>
           <tr>
             <td class="mono">1997.11–2000.09<span class="dur" data-i18n="fo.e3.dur">(2 yr 11 mo.)</span></td>
@@ -227,7 +232,7 @@ const _L = {
     "fo.sum.tag":"Summary","fo.sum.h2":"29 years, one track",
     "fo.f1.t":"Education","fo.f1.d":"B.S. in Computer Science, KAIST (1990–1997). M.S. in Computer Engineering, Seoul National University (2001–2004).",
     "fo.f2.t":"Leadership","fo.f2.d":"CTO or technical director at six organizations, most recently EY Hanyoung, Orientum, and Wizdom.",
-    "fo.f3.t":"Range","fo.f3.d":"<li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li><li><b>Operating systems</b> — system modules, device drivers, Samsung mobile platforms (bada, Tizen)</li><li><b>Mobility</b> — O2O mobility platform</li><li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li><li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>",
+    "fo.f3.t":"Range","fo.f3.d":"<li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li><li><b>Operating systems</b> — kernel modules, device drivers, Samsung mobile platforms (bada, Tizen)</li><li><b>Mobility</b> — O2O mobility platform</li><li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li><li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>",
 
     "fo.rec.tag":"Career","fo.rec.h2":"Full history",
     "fo.th.period":"Period","fo.th.role":"Organization · Role","fo.th.duties":"Key duties",
@@ -254,6 +259,8 @@ const _L = {
     "fo.e5.dur":"(5 mo.)",
     "fo.e4.role":"TmaxSoft, Tech Lab — OS Team Lead",
     "fo.e4.dur":"(4 yr 9 mo.)",
+    "fo.e6.role":"Aicom — Part-time Engineer",
+    "fo.e6.dur":"(9 mo.)",
     "fo.e2.role":"Ingen — Senior Researcher",
     "fo.e2.dur":"(2 yr 6 mo.)",
     "fo.e3.role":"AIO Corporation / AIO Korea — Software Team Lead",
@@ -279,7 +286,7 @@ const _L = {
     "fo.sum.tag":"요약","fo.sum.h2":"29년, 하나의 트랙",
     "fo.f1.t":"학력","fo.f1.d":"KAIST 전산학 학사(1990–1997). 서울대학교 컴퓨터공학 석사(2001–2004).",
     "fo.f2.t":"기술 리더십","fo.f2.d":"여섯 개 조직에서 CTO 또는 기술총괄. 가장 최근은 EY한영, 오리엔텀, 위즈돔.",
-    "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 시스템 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼(bada·타이젠)</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li>",
+    "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 커널 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼(bada·타이젠)</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li>",
 
     "fo.rec.tag":"경력","fo.rec.h2":"전체 이력",
     "fo.th.period":"기간","fo.th.role":"조직·역할","fo.th.duties":"주요 업무",
@@ -319,7 +326,10 @@ const _L = {
     "fo.e4.duties":"<li>임베디드 OS 1.0 개발 총괄 — XScale/ARM, 멀티태스킹·가상메모리·플래시 파일시스템·TCP/IP</li><li>범용 서버 OS 2.0 개발 총괄 — SMP·멀티유저</li><li>커널 동기화·스케줄러·IPC</li><li>은행 계정계 다운사이징(한미은행 메인프레임→유닉스)·신한은행 차세대 — 공통 모듈</li>",
     "fo.e2.role":"인젠 — 선임연구원",
     "fo.e2.dur":"(2년 6개월)",
-    "fo.e2.duties":"<li>호스트 기반 침입탐지·RBAC·DAC/MAC 연구</li><li>리눅스 감사 시스템(LxBSM) — 시스템콜 가로채기 디바이스 드라이버</li><li>MPC8260 VPN 라우터 임베디드 리눅스 이식(아이콤)</li><li>해외사업본부 기술 프레젠테이션(싱가폴·말레이시아·일본)</li>",
+    "fo.e2.duties":"<li>호스트 기반 침입탐지·RBAC·DAC/MAC 연구</li><li>리눅스 감사 시스템(LxBSM) — 시스템콜 가로채기 디바이스 드라이버</li><li>상용 유닉스(Solaris·HP-UX·AIX) ACL·레이블 검증 모듈</li><li>해외사업본부 기술 프레젠테이션(싱가폴·말레이시아·일본)</li>",
+    "fo.e6.role":"아이콤 — 파트타임 엔지니어",
+    "fo.e6.dur":"(9개월)",
+    "fo.e6.duties":"<li>리눅스 2.4 MPC8260 내장형 보드 이식 — VPN 라우터</li><li>IPSec 지원 FreeS/WAN 이식</li><li>BDM 툴 플래시 이미지 버닝·디버깅, 부트로더 플래시 섹터 어드레싱 문제 해결</li><li>제한된 메모리 용량에 맞춘 리눅스 다운사이징 최적화</li>",
     "fo.e3.role":"AIO Corporation / AIO 코리아 — 소프트웨어 팀장",
     "fo.e3.dur":"(2년 11개월)",
     "fo.e3.duties":"<li>반도체 웨이퍼 처리장비 제어 SW(Visual C++/Windows NT)</li><li>임베디드 SBC 직렬 I/O 디바이스 드라이버</li><li>pSOS 기반 제어시스템 8비트→32비트 업그레이드</li><li>미국 캘리포니아·경기 이천 근무</li>",
