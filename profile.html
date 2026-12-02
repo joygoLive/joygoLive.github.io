@@ -76,7 +76,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
         <ul class="duty-list" data-i18n-html="fo.hx.d">
           <li><b>2026–</b> — 16 live services designed and built solo with AI coding agents: MAVLink v2 drone console (own simulator, geofence upload, airspace checks), on-device pose inference, quantum middleware, smart contracts, exchange and mall</li>
           <li><b>2003–2007</b> — embedded and server OS kernels (scheduler, IPC, synchronization); ProFrame, a C-based core-banking framework (Shinhan Bank next-gen)</li>
-          <li><b>2000–2003</b> — syscall-intercepting driver for the Linux audit system (LxBSM); Linux bring-up on an MPC8260 embedded board</li>
+          <li><b>2000–2003</b> — syscall-hooking driver for the Linux audit system (LxBSM); Linux bring-up on an MPC8260 embedded board</li>
           <li><b>1997–2000</b> — semiconductor automation equipment: serial-I/O drivers for robot arm and pump controllers, control system on the pSOS real-time OS</li>
         </ul>
       </div>
@@ -196,7 +196,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           <tr>
             <td class="mono">2000.10–2003.03<span class="dur" data-i18n="fo.e2.dur">(2 yr 6 mo.)</span></td>
             <td class="role"><span class="badge eng" data-i18n="fo.tier.eng">Engineer</span><br><span data-i18n="fo.e2.role">Ingen — Senior Researcher</span></td>
-            <td><ul class="duty-list" data-i18n-html="fo.e2.duties"><li>Host-based intrusion detection, RBAC, DAC/MAC research</li><li>Linux audit system (LxBSM) — syscall-intercepting device driver</li><li>ACL/label test modules on commercial Unix (Solaris, HP-UX, AIX)</li><li>Overseas technical presentations — Singapore, Malaysia, Japan</li></ul></td>
+            <td><ul class="duty-list" data-i18n-html="fo.e2.duties"><li>Host-based intrusion detection, RBAC, DAC/MAC research</li><li>Linux audit system (LxBSM) — syscall-hooking device driver</li><li>ACL/label test modules on commercial Unix (Solaris, HP-UX, AIX)</li><li>Overseas technical presentations — Singapore, Malaysia, Japan</li></ul></td>
           </tr>
           <tr>
             <td class="mono">2000.10–2001.06<span class="dur" data-i18n="fo.e6.dur">(9 mo.)</span></td>
@@ -317,7 +317,7 @@ const _L = {
 
     "fo.sum.tag":"요약","fo.sum.h2":_yrs+"년째, 하나의 트랙",
     "fo.hx.t":"직접 개발",
-    "fo.hx.d":"<li><b>2026–</b> — AI 코딩 에이전트 기반 서비스 16종 1인 설계·구현·운영: MAVLink v2 드론 관제(자체 시뮬레이터·지오펜스 업로드·공역 검사), 온디바이스 자세 추론, 양자 미들웨어, 스마트 컨트랙트, 거래소·쇼핑몰</li><li><b>2003–2007</b> — 임베디드·서버 OS 커널(스케줄러·IPC·동기화), C 기반 코어뱅킹 프레임워크 ProFrame(신한은행 차세대)</li><li><b>2000–2003</b> — 리눅스 감사 시스템(LxBSM) 시스템콜 가로채기 드라이버, MPC8260 임베디드 보드 리눅스 이식</li><li><b>1997–2000</b> — 반도체 자동화 장비: 로봇 암·펌프 제어기 직렬 통신 드라이버, pSOS 실시간 OS 기반 제어 시스템</li>",
+    "fo.hx.d":"<li><b>2026–</b> — AI 코딩 에이전트 기반 서비스 16종 1인 설계·구현·운영: MAVLink v2 드론 관제(자체 시뮬레이터·지오펜스 업로드·공역 검사), 온디바이스 자세 추론, 양자 미들웨어, 스마트 컨트랙트, 거래소·쇼핑몰</li><li><b>2003–2007</b> — 임베디드·서버 OS 커널(스케줄러·IPC·동기화), C 기반 코어뱅킹 프레임워크 ProFrame(신한은행 차세대)</li><li><b>2000–2003</b> — 리눅스 감사 시스템(LxBSM) 시스템콜 후킹 드라이버, MPC8260 임베디드 보드 리눅스 이식</li><li><b>1997–2000</b> — 반도체 자동화 장비: 로봇 암·펌프 제어기 직렬 통신 드라이버, pSOS 실시간 OS 기반 제어 시스템</li>",
     "fo.f1.t":"배경",
     "fo.f1.d":"<li><b>학력</b> — KAIST 전산학 학사(1990–1997), 서울대학교 컴퓨터공학 석사(2001–2004)</li><li><b>해외</b> — 미국 캘리포니아 현지 근무 2년 6개월(AIO Corporation)</li><li><b>리더십</b> — 여섯 개 조직 CTO 또는 기술총괄, 가장 최근은 EY한영·오리엔텀·위즈돔</li>",
     "fo.st.t":"기술 스택","fo.st.l1":"언어",
@@ -368,7 +368,7 @@ const _L = {
     "fo.e4.duties":"<li>임베디드 OS 1.0 개발 총괄 — XScale/ARM, 멀티태스킹·가상메모리·플래시 파일시스템·TCP/IP</li><li>범용 서버 OS 2.0 개발 총괄 — SMP·멀티유저</li><li>커널 동기화·스케줄러·IPC</li><li>신한은행 차세대(IT-UPGRADE, 2004–2005) — C 기반 코어뱅킹 프레임워크 ProFrame(프로프레임) 개발, 공통 패키지(시스템 인터페이스·IO 처리·업무 연동) 담당</li><li>은행 계정계 다운사이징 — 한미은행 IBM 메인프레임(CICS·COBOL) → 유닉스(Tmax·Oracle·C), 공통 모듈 담당</li>",
     "fo.e2.role":"인젠 — 선임연구원",
     "fo.e2.dur":"(2년 6개월)",
-    "fo.e2.duties":"<li>호스트 기반 침입탐지·RBAC·DAC/MAC 연구</li><li>리눅스 감사 시스템(LxBSM) — 시스템콜 가로채기 디바이스 드라이버</li><li>상용 유닉스(Solaris·HP-UX·AIX) ACL·레이블 검증 모듈</li><li>해외사업본부 기술 프레젠테이션(싱가폴·말레이시아·일본)</li>",
+    "fo.e2.duties":"<li>호스트 기반 침입탐지·RBAC·DAC/MAC 연구</li><li>리눅스 감사 시스템(LxBSM) — 시스템콜 후킹 디바이스 드라이버</li><li>상용 유닉스(Solaris·HP-UX·AIX) ACL·레이블 검증 모듈</li><li>해외사업본부 기술 프레젠테이션(싱가폴·말레이시아·일본)</li>",
     "fo.e6.role":"아이콤 — 파트타임 엔지니어",
     "fo.e6.dur":"(9개월)",
     "fo.e6.duties":"<li>리눅스 2.4 MPC8260 내장형 보드 이식 — VPN 라우터</li><li>IPSec 지원 FreeS/WAN 이식</li><li>BDM 툴 플래시 이미지 버닝·디버깅, 부트로더 플래시 섹터 어드레싱 문제 해결</li><li>제한된 메모리 용량에 맞춘 리눅스 다운사이징 최적화</li>",
