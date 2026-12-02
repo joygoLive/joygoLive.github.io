@@ -320,7 +320,7 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
 .career-tbl td.mono .dur{display:block;font-size:10.5px;color:var(--text-dim);opacity:.7;margin-top:3px}
 .career-tbl td.role{min-width:200px}
 .career-tbl td.role .badge{margin-bottom:6px}
-.career-tbl td.role span:last-child{display:block;font-size:14px;font-weight:700;color:var(--ink);line-height:1.4}
+.career-tbl td.role > span:last-child{display:block;font-size:14px;font-weight:700;color:var(--ink);line-height:1.4}
 .career-tbl tr:hover td{background:var(--surface-2)}
 .duty-list{list-style:none;display:flex;flex-direction:column;gap:5px;min-width:260px}
 .duty-list li{position:relative;padding-left:13px;font-size:13px;color:var(--text2);line-height:1.5}

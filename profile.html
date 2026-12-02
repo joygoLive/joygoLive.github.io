@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>joygoLive — Founder</title>
-<meta name="description" content="Founder of joygoLive. Systems engineer and technical leader since 1997 — embedded kernels, security, blockchain infrastructure, and quantum computing middleware." />
+<meta name="description" content="Founder of joygoLive. Systems engineer and technical leader since 1997 — operating systems, security, blockchain infrastructure, quantum computing middleware, and now AI-assisted solo development." />
 <meta property="og:title" content="joygoLive — Founder" />
-<meta property="og:description" content="Founder of joygoLive. Systems engineer and technical leader since 1997 — embedded kernels, security, blockchain infrastructure, and quantum computing middleware." />
+<meta property="og:description" content="Founder of joygoLive. Systems engineer and technical leader since 1997 — operating systems, security, blockchain infrastructure, quantum computing middleware, and now AI-assisted solo development." />
 <meta property="og:type" content="website" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
 <meta name="theme-color" id="themeColor" content="#ffffff" />
@@ -59,7 +59,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
       <div class="hero-kicker mono" data-i18n="fo.kicker">Founder</div>
     </div>
     <h1 data-i18n="fo.h1">Career summary</h1>
-    <p class="lead" data-i18n="fo.lead">Systems engineer and technical leader since 1997. Operating systems and security first, then financial, mobility, and blockchain platforms, now quantum computing middleware.</p>
+    <p class="lead" data-i18n="fo.lead">Systems engineer and technical leader since 1997. Operating systems and security first, then financial, mobility, and blockchain platforms and quantum computing middleware; now building and running services solo with AI coding agents.</p>
   </div>
 </section>
 
@@ -68,7 +68,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow" data-i18n="fo.sum.tag">Summary</div>
-      <h2 data-i18n="fo.sum.h2">29 years, one track</h2>
+      <h2 data-i18n="fo.sum.h2">29 years in, one track</h2>
     </div>
     <div class="facts">
       <div class="fact fade">
@@ -87,6 +87,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           <li><b>Mobility</b> — O2O mobility platform</li>
           <li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li>
           <li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>
+          <li><b>AI-assisted development</b> — 16 services built and run solo with AI coding agents</li>
         </ul>
       </div>
     </div>
@@ -111,6 +112,11 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td class="mono">2026.08–<span data-i18n="fo.now">present</span><span class="dur" data-i18n="fo.r0.dur">(5 mo.)</span></td>
+            <td class="role"><span class="badge live" data-i18n="fo.tier.founder">Founder</span><br><span data-i18n="fo.r0.role">joygoLive — Founder (solo build &amp; operations)</span></td>
+            <td><ul class="duty-list" data-i18n-html="fo.r0.duties"><li>Solo build and operations with AI coding agents (Claude Code and others) — planning through deployment and operations</li><li>16 services (one in development) — quantum infrastructure, web AR, wireless environment check, testnet exchange, multi-vendor mall, marketplace core, drone operations console, and more</li><li>Infrastructure — Cloudflare Pages, Workers, D1; self-hosted servers via Cloudflare Tunnel</li><li>Operations automation — external uptime monitoring, Discord incident alerts, daily backups, regression tests</li></ul></td>
+          </tr>
           <tr>
             <td class="mono">2026.04–07<span class="dur" data-i18n="fo.r1.dur">(4 mo.)</span></td>
             <td class="role"><span class="badge live" data-i18n="fo.tier.exec">Executive</span><br><span data-i18n="fo.r1.role">EY Hanyoung — CTO (part-time)</span></td>
@@ -219,24 +225,31 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
 </footer>
 
 <script>
+// 진행 중인 경력의 기간과 총 연차는 열람 시점 기준으로 계산한다 — 고정값이면 다음 달부터 틀린다
+const _since=(y,m)=>{const n=new Date(),t=(n.getFullYear()-y)*12+(n.getMonth()+1-m)+1,yr=Math.floor(t/12),mo=t%12;
+  return{ko:'('+[yr&&yr+'년',mo&&mo+'개월'].filter(Boolean).join(' ')+')',en:'('+[yr&&yr+' yr',mo&&mo+' mo.'].filter(Boolean).join(' ')+')'};};
+const _r0=_since(2026,8), _yrs=new Date().getFullYear()-1997;
 const _L = {
   en:{
     "nav.services":"Portfolio","nav.company":"Company","nav.ideas":"Bring an idea",
 
     "fo.kicker":"Founder",
     "fo.h1":"Career summary",
-    "fo.lead":"Systems engineer and technical leader since 1997. Operating systems and security first, then financial, mobility, and blockchain platforms, now quantum computing middleware.",
+    "fo.lead":"Systems engineer and technical leader since 1997. Operating systems and security first, then financial, mobility, and blockchain platforms and quantum computing middleware; now building and running services solo with AI coding agents.",
 
-    "fo.tier.exec":"Executive","fo.tier.mgmt":"Management","fo.tier.eng":"Engineer",
+    "fo.tier.founder":"Founder","fo.tier.exec":"Executive","fo.tier.mgmt":"Management","fo.tier.eng":"Engineer",
 
-    "fo.sum.tag":"Summary","fo.sum.h2":"29 years, one track",
+    "fo.sum.tag":"Summary","fo.sum.h2":_yrs+" years in, one track",
     "fo.f1.t":"Education","fo.f1.d":"B.S. in Computer Science, KAIST (1990–1997). M.S. in Computer Engineering, Seoul National University (2001–2004).",
     "fo.f2.t":"Leadership","fo.f2.d":"CTO or technical director at six organizations, most recently EY Hanyoung, Orientum, and Wizdom.",
-    "fo.f3.t":"Range","fo.f3.d":"<li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li><li><b>Operating systems</b> — kernel modules, device drivers, Samsung mobile platforms (bada, Tizen)</li><li><b>Mobility</b> — O2O mobility platform</li><li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li><li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li>",
+    "fo.f3.t":"Range","fo.f3.d":"<li><b>Security</b> — intrusion-detection systems, DB encryption (one registered patent)</li><li><b>Operating systems</b> — kernel modules, device drivers, Samsung mobile platforms (bada, Tizen)</li><li><b>Mobility</b> — O2O mobility platform</li><li><b>Blockchain</b> — cryptocurrency exchanges, Klaytn/Wemade blockchain platforms</li><li><b>Quantum computing</b> — middleware across IBM, IQM, and IonQ hardware</li><li><b>AI-assisted development</b> — 16 services built and run solo with AI coding agents</li>",
 
     "fo.rec.tag":"Career","fo.rec.h2":"Full history",
     "fo.th.period":"Period","fo.th.role":"Organization · Role","fo.th.duties":"Key duties",
 
+    "fo.now":"present",
+    "fo.r0.role":"joygoLive — Founder (solo build & operations)",
+    "fo.r0.dur":_r0.en,
     "fo.r1.role":"EY Hanyoung — CTO (part-time)",
     "fo.r1.dur":"(4 mo.)",
     "fo.r2.role":"Orientum, Quantum Computing Lab — Technical Director",
@@ -279,18 +292,22 @@ const _L = {
 
     "fo.kicker":"대표",
     "fo.h1":"경력 요약",
-    "fo.lead":"1997년부터 시스템 엔지니어 겸 기술 리더. 운영체제·보안에서 출발, 금융·모빌리티·블록체인 플랫폼을 거쳐 현재 양자 컴퓨팅 미들웨어.",
+    "fo.lead":"1997년부터 시스템 엔지니어 겸 기술 리더. 운영체제·보안에서 출발, 금융·모빌리티·블록체인 플랫폼과 양자 컴퓨팅 미들웨어를 거쳐 현재 AI 코딩 에이전트 기반 1인 서비스 개발·운영.",
 
-    "fo.tier.exec":"임원","fo.tier.mgmt":"운영관리","fo.tier.eng":"엔지니어",
+    "fo.tier.founder":"대표","fo.tier.exec":"임원","fo.tier.mgmt":"운영관리","fo.tier.eng":"엔지니어",
 
-    "fo.sum.tag":"요약","fo.sum.h2":"29년, 하나의 트랙",
+    "fo.sum.tag":"요약","fo.sum.h2":_yrs+"년째, 하나의 트랙",
     "fo.f1.t":"학력","fo.f1.d":"KAIST 전산학 학사(1990–1997). 서울대학교 컴퓨터공학 석사(2001–2004).",
     "fo.f2.t":"기술 리더십","fo.f2.d":"여섯 개 조직에서 CTO 또는 기술총괄. 가장 최근은 EY한영, 오리엔텀, 위즈돔.",
-    "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 커널 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼(bada·타이젠)</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li>",
+    "fo.f3.t":"영역","fo.f3.d":"<li><b>보안</b> — 침입탐지시스템, DB 암호화(등록 특허 1건)</li><li><b>운영체제</b> — 커널 모듈, 디바이스 드라이버, 삼성향 모바일 플랫폼(bada·타이젠)</li><li><b>모빌리티</b> — O2O 모빌리티 플랫폼</li><li><b>블록체인</b> — 암호화폐 거래소, 클레이튼/위메이드 블록체인 플랫폼</li><li><b>양자 컴퓨팅</b> — IBM·IQM·IonQ 하드웨어 대상 미들웨어</li><li><b>AI 기반 개발</b> — AI 코딩 에이전트로 서비스 16종 1인 개발·운영</li>",
 
     "fo.rec.tag":"경력","fo.rec.h2":"전체 이력",
     "fo.th.period":"기간","fo.th.role":"조직·역할","fo.th.duties":"주요 업무",
 
+    "fo.now":"현재",
+    "fo.r0.role":"joygoLive — 대표(1인 개발·운영)",
+    "fo.r0.dur":_r0.ko,
+    "fo.r0.duties":"<li>AI 코딩 에이전트(Claude Code 등) 기반 1인 개발·운영 — 기획부터 배포·운영까지 전 과정</li><li>서비스 16종(1종 개발 중) — 양자 인프라, 웹 AR, 무선 환경 점검, 테스트넷 거래소, 멀티벤더 쇼핑몰, 중개 플랫폼, 드론 관제 콘솔 등</li><li>인프라 — Cloudflare Pages·Workers·D1, Cloudflare Tunnel 기반 자체 서버</li><li>운영 자동화 — 외부 가동 감시, 디스코드 장애 알림, 일일 백업, 회귀 시험</li>",
     "fo.r1.role":"EY한영 — CTO(파트타임)",
     "fo.r1.duties":"<li>KAT 세무 컴플라이언스 시스템 개발 총괄</li><li>법인세 신고·이전가격 컴플라이언스 모듈 개발</li><li>레거시 오라클/자바 시스템 고도화</li><li>Next.js/PostgreSQL 차세대 시스템 구축</li><li>AI 기반 개발체계·Azure 인프라 구성</li>",
     "fo.r1.dur":"(4개월)",
