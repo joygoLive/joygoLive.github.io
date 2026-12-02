@@ -317,6 +317,7 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
 .career-tbl th:last-child,.career-tbl td:last-child{border-right:0}
 .career-tbl tr:last-child td{border-bottom:0}
 .career-tbl td.mono{font-family:var(--font-mono);font-size:12px;color:var(--text-dim);white-space:nowrap;padding-top:17px;background:var(--surface-2)}
+.career-tbl td.mono .dur{display:block;font-size:10.5px;color:var(--text-dim);opacity:.7;margin-top:3px}
 .career-tbl td.role{min-width:200px}
 .career-tbl td.role .badge{margin-bottom:6px}
 .career-tbl td.role span:last-child{display:block;font-size:14px;font-weight:700;color:var(--ink);line-height:1.4}
