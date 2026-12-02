@@ -297,13 +297,6 @@ footer{border-top:1px solid var(--border);background:var(--alt);padding:40px 0;c
 .badge.beta{color:#6d28d9;background:rgba(109,40,217,.08);border-color:rgba(109,40,217,.25)}
 
 /* ── founder / about page ──────────────────────────────────────────────── */
-.stat-row{display:flex;flex-wrap:wrap;margin-top:36px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.stat{flex:1;min-width:150px;padding:18px 22px 18px 0;border-left:1px solid var(--border)}
-.stat:first-child{border-left:0;padding-left:0}
-.stat b{display:block;font-family:var(--font-mono);font-size:25px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
-.stat span{display:block;font-size:12px;color:var(--text-dim);margin-top:5px;line-height:1.4}
-
-
 .tl-group{margin-top:28px;display:flex;flex-direction:column;gap:24px}
 .tl-item{border-left:2px solid var(--border);padding:1px 0 1px 20px;position:relative}
 .tl-item::before{content:"";position:absolute;left:-5px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
