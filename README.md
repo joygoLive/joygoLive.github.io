@@ -8,6 +8,7 @@ All pages are read-only — introduction and positioning only, no app functional
 ```
 index.html          company landing — hero + service cards + how they get built
 uqh/index.html      UQH — Universal Quantum Hub (quantum computing middleware)
+uqh/2026/index.html UQH 2026 operations review (figures fixed as of 2026-12-14)
 amc/index.html      AMC — AI Motion Coaching (community sports)
 bor/index.html      BOR — Blockchain On-chain Raffle
 wcp/index.html      WCP — Web Capability Probe
@@ -124,12 +125,14 @@ UQH and AMC copy is derived from their own repositories' READMEs and planning do
 
 ## Hosting — portable by design
 
-Host-agnostic so it can move off GitHub Pages with zero rework:
+The static pages are host-agnostic and can move to another host with zero rework:
 
-- **Copy the tree as-is** to any static host (GitHub Pages, Netlify, Vercel, Cloudflare
-  Pages, S3 + CloudFront, nginx, Apache, …). Nothing is generated at deploy time.
-- **No platform-specific config.** `.nojekyll` only matters on GitHub Pages and is harmless
-  everywhere else.
+- **Copy the tree as-is** to any static host (Cloudflare Pages, GitHub Pages, Netlify,
+  Vercel, S3 + CloudFront, nginx, Apache, …). Nothing is generated at deploy time.
+- **One exception: the ideas board.** `functions/` (the `/api/*` endpoints) and the D1
+  database bound in `wrangler.toml` run on Cloudflare Pages only. On another host the
+  static pages still work and the board does not. Setup: `IDEAS-SETUP.md`.
+- `.nojekyll` only matters on GitHub Pages and is harmless everywhere else.
 - **All paths are relative.**
 - **One external dependency:** Google Fonts (Inter / JetBrains Mono / Noto Sans KR) over
   CDN. This works from any host and is not a lock-in. Korean (Noto Sans KR) is served as a
@@ -140,4 +143,11 @@ Analytics is GoatCounter — cookieless, so no consent banner is required.
 
 ## Currently hosted at
 
-GitHub Pages → https://joygolive.github.io/
+Cloudflare Pages (project `joygolive`) → https://joygolive.com/
+
+- **Deploy:** every push to `main` runs `.github/workflows/deploy.yml`, which uploads the
+  tree with `wrangler pages deploy`. The workflow file says why it does not use
+  Cloudflare's own Git integration.
+- **Also served at** https://www.joygolive.com/ and https://joygolive.pages.dev/.
+- **https://joygolive.github.io/ is stale.** GitHub Pages has not rebuilt since
+  2026-08-24, so pages added after that return 404 there. Link to joygolive.com.
