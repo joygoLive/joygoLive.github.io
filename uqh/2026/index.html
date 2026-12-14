@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>joygoLive: UQH 2026 Operations Review</title>
+<meta name="description" content="UQH 2026 operations review: real QPU runs across eight vendors, daily calibration tracking of 21 devices, autonomous operations, and the year's engineering activity." />
+<meta property="og:title" content="joygoLive: UQH 2026 Operations Review" />
+<meta property="og:description" content="A year of operating a vendor-neutral quantum platform, in numbers: QPU runs, device calibration trends, autonomous operations." />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2" />
+<meta name="theme-color" id="themeColor" content="#ffffff" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/site.css" />
+<script>try{var t=localStorage.getItem('joygo_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}
+try{var d=document.documentElement.getAttribute('data-theme');
+document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(prefers-color-scheme:dark)').matches))?'#0b0e11':'#ffffff';}catch(e){}</script>
+<style>
+/* 장비 표의 판정 칸: 색 대신 단색 글리프 + 낱말로 방향을 적는다 */
+.dir{font-family:var(--font-mono);font-size:12px;white-space:nowrap}
+.dir.up{color:var(--accent-2)}
+.dir.down{color:#b45309}
+/* .fill 은 span 이라 블록으로 세워야 width 가 먹는다 */
+#runs .bar-row .fill{display:block}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand-group">
+      <a href="../../" class="brand" aria-label="joygoLive">
+        <svg viewBox="0 0 32 32" aria-hidden="true" class="mk"><rect class="mk-bg" x=".6" y=".6" width="30.8" height="30.8" rx="6.6"/><rect class="mk-joy" x="6.5" y="12.5" width="5" height="13.5" rx="1"/><rect class="mk-go" x="13.5" y="17" width="5" height="9" rx="1"/><rect class="mk-live" x="20.5" y="8" width="5" height="18" rx="1"/></svg>
+        <span>joy<span class="go">go</span><span class="dot">Live</span></span>
+      </a>
+      <span class="brand-sep" aria-hidden="true">/</span>
+      <a href="../" class="svc-name">UQH</a>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#runs" data-i18n="nav.runs">QPU runs</a>
+      <a href="#calibration" data-i18n="nav.calibration">Calibration</a>
+      <a href="#operations" data-i18n="nav.operations">Operations</a>
+      <a href="#engineering" data-i18n="nav.engineering">Engineering</a>
+      <a href="#limits" data-i18n="nav.limits">Limits</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="language">
+      <button data-lang="en" onclick="setLang('en')">EN</button>
+      <button data-lang="ko" onclick="setLang('ko')">한국어</button>
+    </div>
+    <div class="theme-toggle" role="group" aria-label="theme">
+      <button data-theme-set="light" onclick="setTheme('light')" aria-label="Light" title="Light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button data-theme-set="dark" onclick="setTheme('dark')" aria-label="Dark" title="Dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+    <button class="menu-btn" aria-label="menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleNav(this)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+<a id="top"></a>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-kicker mono" data-i18n="hero.kicker">UQH · 2026 Operations Review</div>
+    <div style="margin:-8px 0 20px"><span class="badge beta" data-i18n="hero.asof">As of 2026-12-14</span></div>
+    <h1 data-i18n-html="hero.title">A year of <span class="grad">operating</span> UQH</h1>
+    <p class="lead" data-i18n="hero.sub">From the first real QPU run in April 2026 to mid-December: what ran, on which hardware, how the devices themselves changed over the year, and how the platform kept itself running.</p>
+    <div class="cta-row">
+      <a href="../" class="btn btn-primary" data-i18n="hero.cta1">About UQH</a>
+      <a href="#limits" class="btn btn-ghost" data-i18n="hero.cta2">What this does not claim</a>
+    </div>
+    <div class="byline" data-i18n-html="hero.byline">A service by joygoLive, built here and operated here. Beta. Figures below come from the platform's own job records, calibration history and repository.</div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section alt" style="padding:48px 0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="n">1,023</div><div class="l" data-i18n="stat.jobs">Real QPU jobs in 2026</div></div>
+      <div class="stat"><div class="n">18</div><div class="l" data-i18n="stat.devices">Devices run on</div></div>
+      <div class="stat"><div class="n">8</div><div class="l" data-i18n="stat.vendors">Hardware vendors</div></div>
+      <div class="stat"><div class="n">12</div><div class="l" data-i18n="stat.frameworks">Input frameworks</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RUNS -->
+<section id="runs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="run.tag">QPU runs</div>
+      <h2 data-i18n="run.h2">1,023 jobs on real hardware, four modalities</h2>
+      <p class="lead" data-i18n="run.lead">Every job below went to a physical quantum processor, not a simulator. The spread across vendors is what a vendor-neutral platform is for: one submission path, eight vendors behind it.</p>
+    </div>
+    <div class="app-chart" style="max-width:720px">
+      <div class="chart-cap" data-i18n="run.cap">Jobs by vendor · 2026</div>
+      <div class="bar-row"><span class="nm">IQM</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">678</span></div>
+      <div class="bar-row"><span class="nm">IBM</span><span class="track"><span class="fill" style="width:33.9%"></span></span><span class="v">230</span></div>
+      <div class="bar-row"><span class="nm">Quandela</span><span class="track"><span class="fill" style="width:7.5%"></span></span><span class="v">51</span></div>
+      <div class="bar-row"><span class="nm">IonQ</span><span class="track"><span class="fill" style="width:4%"></span></span><span class="v">27</span></div>
+      <div class="bar-row"><span class="nm">Pasqal</span><span class="track"><span class="fill" style="width:2.2%"></span></span><span class="v">15</span></div>
+      <div class="bar-row"><span class="nm">Rigetti</span><span class="track"><span class="fill" style="width:2.1%"></span></span><span class="v">14</span></div>
+      <div class="bar-row"><span class="nm">QuEra</span><span class="track"><span class="fill" style="width:1%"></span></span><span class="v">7</span></div>
+      <div class="bar-row"><span class="nm">Quantinuum</span><span class="track"><span class="fill" style="width:.4%"></span></span><span class="v">1</span></div>
+    </div>
+    <div class="facts">
+      <div class="fact fade" data-i18n-html="run.f1"><b>89% completed</b><span>911 of 1,023 jobs returned results. 90 were canceled before execution; 22 ended in a vendor-side or circuit error.</span></div>
+      <div class="fact fade" data-i18n-html="run.f2"><b>910,586 shots</b><span>Measured across superconducting, trapped-ion, neutral-atom and photonic processors.</span></div>
+      <div class="fact fade" data-i18n-html="run.f3"><b>Qiskit 72%, eleven others</b><span>PennyLane, Qrisp, Perceval, OpenQASM, Pulser, QIR, Cirq, Braket-AHS, Qadence, CUDA-Q and QEC hardware runs make up the rest.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CALIBRATION -->
+<section id="calibration" class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="cal.tag">Device calibration</div>
+      <h2 data-i18n="cal.h2">21 devices tracked daily: some improved, some degraded</h2>
+      <p class="lead" data-i18n="cal.lead">Vendors publish calibration data (gate errors, readout error, coherence times) and the platform records it every day. A year of that history shows hardware does not only get better.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="vtable">
+        <thead><tr><th data-i18n="cal.c0">Device</th><th data-i18n="cal.c1">Change over the year</th><th data-i18n="cal.c2">Direction</th></tr></thead>
+        <tbody>
+          <tr><td>IQM Emerald</td><td data-i18n="cal.r1">Two-qubit error 0.72% → 0.28%</td><td><span class="dir up" data-i18n="cal.up">↑ improved</span></td></tr>
+          <tr><td>IQM Garnet</td><td data-i18n="cal.r2">Error figures improved overall</td><td><span class="dir up" data-i18n="cal.up2">↑ improved</span></td></tr>
+          <tr><td>IBM Kingston</td><td data-i18n="cal.r3">Readout error down</td><td><span class="dir up" data-i18n="cal.up3">↑ improved</span></td></tr>
+          <tr><td>IBM Fez</td><td data-i18n="cal.r4">Readout error down, T1 about 10% shorter</td><td><span class="dir" data-i18n="cal.mix">↕ mixed</span></td></tr>
+          <tr><td>IQM Sirius</td><td data-i18n="cal.r5">Two-qubit error 1.5% → 1.8%</td><td><span class="dir down" data-i18n="cal.dn">↓ degraded</span></td></tr>
+          <tr><td>IBM Marrakesh</td><td data-i18n="cal.r6">Readout error up 26%; qubits marked unusable 6 → 14 of 156</td><td><span class="dir down" data-i18n="cal.dn2">↓ degraded</span></td></tr>
+          <tr><td>IonQ Forte Enterprise-1</td><td data-i18n="cal.r7">Two-qubit error 0.93% → 1.3–1.5%</td><td><span class="dir down" data-i18n="cal.dn3">↓ degraded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="facts">
+      <div class="fact fade" data-i18n-html="cal.f1"><b>Anomalies flagged, then checked</b><span>A statistical detector flags sharp day-over-day jumps in a device's published figures. Since September it raised 39 cases for review: 27 were closed once the shift was traced, 12 dismissed as noise.</span></div>
+      <div class="fact fade" data-i18n-html="cal.f2"><b>Maintenance kept out of the trend</b><span>When a vendor marks a device offline or under maintenance and keeps republishing the same figures, those repeats are recorded once, so a stale number does not pass for a fresh measurement.</span></div>
+      <div class="fact fade" data-i18n-html="cal.f3"><b>Unusable qubits counted apart</b><span>Qubits a vendor marks unusable are excluded from device averages and counted separately, so one dead qubit cannot drag a device's headline error.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- OPERATIONS -->
+<section id="operations">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="ops.tag">Operations</div>
+      <h2 data-i18n="ops.h2">A platform that checks itself</h2>
+      <p class="lead" data-i18n="ops.lead">Since July an autonomous operations layer has run alongside the service. It acts on routine findings by itself and queues anything that needs a decision for a person.</p>
+    </div>
+    <div class="pts">
+      <div class="pt fade"><b data-i18n="ops.1.t">Self-check four times a day</b><span data-i18n="ops.1.d">Service health, scheduler, calibration freshness, job queue and disk. Once a night the check goes further and actually restores the latest backups.</span></div>
+      <div class="pt fade"><b data-i18n="ops.2.t">Backups restored, not assumed</b><span data-i18n="ops.2.d">Encrypted backups are made daily and copied off-site. The nightly check decrypts them and verifies integrity and contents rather than trusting a success line in a log.</span></div>
+      <div class="pt fade"><b data-i18n="ops.3.t">SDK releases watched</b><span data-i18n="ops.3.d">New versions of every supported vendor SDK are detected and proposed for upgrade. Each is reviewed before it ships: compatibility with existing jobs comes first.</span></div>
+      <div class="pt fade"><b data-i18n="ops.4.t">Decisions stay with a person</b><span data-i18n="ops.4.d">Device retirement, policy changes and upgrades are proposals, not actions. 206 proposals were raised in 2026, and none took effect without review.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGINEERING -->
+<section id="engineering" class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="eng.tag">Engineering</div>
+      <h2 data-i18n="eng.h2">Built in 2026, from an empty repository</h2>
+      <p class="lead" data-i18n="eng.lead">The repository opened on 2026-03-29. Most of the platform was built between May and August; since September the work has been operating and hardening it.</p>
+    </div>
+    <div class="facts">
+      <div class="fact fade" data-i18n-html="eng.f1"><b>1,625 commits</b><span>624 features and 577 fixes. 88% of all commits landed between May and August.</span></div>
+      <div class="fact fade" data-i18n-html="eng.f2"><b>58,000 lines of server code</b><span>71 server modules covering the pipeline, vendor adapters, billing, governance and operations, with 89 test files alongside.</span></div>
+      <div class="fact fade" data-i18n-html="eng.f3"><b>Fixes found by operating</b><span>Running every day surfaced faults no test had: vendor fallback values stored as measurements, status pings mistaken for measurement dates. Each was traced and fixed against the vendor's live response.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIMITS -->
+<section id="limits" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="lim.tag">Limits</div>
+      <h2 data-i18n="lim.h2">What this does not claim</h2>
+      <p class="lead" data-i18n="lim.lead">The figures above are a record of one platform's year. Below is what they do not establish.</p>
+    </div>
+    <div class="pts">
+      <div class="pt fade"><b data-i18n="lim.1.t">Calibration figures are the vendors'</b><span data-i18n="lim.1.d">Device errors and coherence times are what each vendor published, recorded daily. UQH did not measure them independently.</span></div>
+      <div class="pt fade"><b data-i18n="lim.2.t">Not a hardware ranking</b><span data-i18n="lim.2.d">A device that improved is not thereby better than one that degraded. Starting points differ, and the table shows change, not level.</span></div>
+      <div class="pt fade"><b data-i18n="lim.3.t">Job counts reflect this platform only</b><span data-i18n="lim.3.d">Which vendors ran most follows from free tiers, access and the experiments chosen here. It says nothing about vendor market share or quality.</span></div>
+      <div class="pt fade"><b data-i18n="lim.4.t">A snapshot</b><span data-i18n="lim.4.d">Figures are as of 2026-12-14 and will not be updated on this page. The platform remains in beta.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" class="mk"><rect class="mk-bg" x=".6" y=".6" width="30.8" height="30.8" rx="6.6"/><rect class="mk-joy" x="6.5" y="12.5" width="5" height="13.5" rx="1"/><rect class="mk-go" x="13.5" y="17" width="5" height="9" rx="1"/><rect class="mk-live" x="20.5" y="8" width="5" height="18" rx="1"/></svg><span>joy<span class="go">go</span><span class="dot" style="color:var(--accent)">Live</span></span></span>
+    <nav class="foot-links">
+      <a href="../../"><span data-i18n="ft.home">Home</span></a>
+      <a href="../"><span data-i18n="ft.uqh">UQH</span></a>
+    </nav>
+    <span data-i18n="ft.copy">© 2026 joygoLive. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+const _L = {
+  en:{
+    "ft.home":"Home","ft.uqh":"UQH","ft.copy":"© 2026 joygoLive. All rights reserved."
+  },
+  ko:{
+    "nav.runs":"QPU 실행","nav.calibration":"캘리브레이션","nav.operations":"운영","nav.engineering":"개발","nav.limits":"한계",
+    "hero.kicker":"UQH · 2026 운영 결산",
+    "hero.asof":"기준일 2026-12-14",
+    "hero.title":"UQH <span class=\"grad\">운영</span> 1년",
+    "hero.sub":"2026년 4월 첫 실 QPU 실행부터 12월 중순까지: 실행 내역과 하드웨어, 장비 자체의 1년간 변화, 플랫폼 자가 운영 체계.",
+    "hero.cta1":"UQH 소개",
+    "hero.cta2":"주장하지 않는 것",
+    "hero.byline":"joygoLive의 서비스. 직접 개발하고 직접 운영합니다. 베타. 아래 수치 출처: 플랫폼 자체 작업 기록·캘리브레이션 이력·저장소.",
+    "stat.jobs":"2026년 실 QPU 작업","stat.devices":"실행 장비","stat.vendors":"하드웨어 벤더","stat.frameworks":"입력 프레임워크",
+    "run.tag":"QPU 실행",
+    "run.h2":"실제 하드웨어 작업 1,023건, 방식 4종",
+    "run.lead":"전부 시뮬레이터가 아닌 물리 양자 프로세서 실행. 벤더별 분포: 벤더 중립 플랫폼의 존재 이유 — 제출 경로 하나, 그 뒤의 벤더 여덟.",
+    "run.cap":"벤더별 작업 수 · 2026",
+    "run.f1":"<b>완료율 89%</b><span>1,023건 중 911건 결과 수신. 실행 전 취소 90건, 벤더 측·회로 오류 종료 22건.</span>",
+    "run.f2":"<b>910,586 shots</b><span>초전도, 이온트랩, 중성원자, 광자 프로세서 전반의 측정 횟수.</span>",
+    "run.f3":"<b>Qiskit 72%, 그 외 11종</b><span>나머지: PennyLane, Qrisp, Perceval, OpenQASM, Pulser, QIR, Cirq, Braket-AHS, Qadence, CUDA-Q, QEC 하드웨어 실행.</span>",
+    "cal.tag":"장비 캘리브레이션",
+    "cal.h2":"21개 장비 매일 추적: 개선과 악화 공존",
+    "cal.lead":"벤더 공개 캘리브레이션 데이터(게이트 오류·판독 오류·결맞음 시간)의 매일 기록. 1년치 이력의 결론: 하드웨어가 좋아지기만 하지는 않음.",
+    "cal.c0":"장비","cal.c1":"1년간 변화","cal.c2":"방향",
+    "cal.r1":"2큐비트 오류 0.72% → 0.28%",
+    "cal.r2":"오류 지표 전반 개선",
+    "cal.r3":"판독 오류 감소",
+    "cal.r4":"판독 오류 감소, T1 약 10% 단축",
+    "cal.r5":"2큐비트 오류 1.5% → 1.8%",
+    "cal.r6":"판독 오류 26% 증가, 사용 불가 큐비트 156개 중 6 → 14",
+    "cal.r7":"2큐비트 오류 0.93% → 1.3–1.5%",
+    "cal.up":"↑ 개선","cal.up2":"↑ 개선","cal.up3":"↑ 개선","cal.mix":"↕ 혼조","cal.dn":"↓ 악화","cal.dn2":"↓ 악화","cal.dn3":"↓ 악화",
+    "cal.f1":"<b>이상 탐지 후 확인</b><span>장비 공개값의 급격한 일간 변동을 통계 탐지기로 포착. 9월 이후 검토 대상 39건 제기: 변화 추적 후 종결 27건, 잡음 판정 기각 12건.</span>",
+    "cal.f2":"<b>점검 구간 추세 제외</b><span>벤더가 장비를 오프라인·점검 중으로 표시한 채 같은 값을 반복 발행하면 이력에 1회만 기록. 묵은 값의 신규 측정 위장 방지.</span>",
+    "cal.f3":"<b>사용 불가 큐비트 별도 집계</b><span>벤더가 사용 불가로 표시한 큐비트는 장비 평균에서 제외하고 개수를 따로 기록. 죽은 큐비트 하나의 대표 오류 왜곡 방지.</span>",
+    "ops.tag":"운영",
+    "ops.h2":"스스로 점검하는 플랫폼",
+    "ops.lead":"7월부터 서비스와 함께 도는 자율 운영 계층. 일상 발견 사항은 자체 처리, 결정이 필요한 사항은 사람의 검토 대기열로.",
+    "ops.1.t":"하루 4회 자가 점검","ops.1.d":"서비스 상태·스케줄러·캘리브레이션 신선도·작업 대기열·디스크. 매일 밤 1회는 최신 백업의 실제 복원까지.",
+    "ops.2.t":"백업 복원 실증","ops.2.d":"암호화 백업 매일 생성, 외부 보관. 야간 점검에서 복호화 후 무결성·내용 검증. 로그의 성공 문구 불신.",
+    "ops.3.t":"SDK 릴리스 감시","ops.3.d":"지원 벤더 SDK 신규 버전 감지 후 업그레이드 제안. 반영 전 검토 필수, 기존 작업 호환성 우선.",
+    "ops.4.t":"결정은 사람에게","ops.4.d":"장비 퇴역·정책 변경·업그레이드는 실행이 아닌 제안. 2026년 제안 206건, 검토 없이 반영된 건 없음.",
+    "eng.tag":"개발",
+    "eng.h2":"빈 저장소에서 시작한 2026년",
+    "eng.lead":"저장소 개설 2026-03-29. 플랫폼 대부분 5~8월 구축, 9월 이후 운영·안정화 중심.",
+    "eng.f1":"<b>커밋 1,625개</b><span>기능 624, 수정 577. 전체 커밋의 88% 5~8월 집중.</span>",
+    "eng.f2":"<b>서버 코드 58,000줄</b><span>파이프라인·벤더 어댑터·과금·거버넌스·운영을 아우르는 서버 모듈 71개, 테스트 파일 89개.</span>",
+    "eng.f3":"<b>운영에서 찾은 결함</b><span>매일 운영으로 드러난, 테스트에 없던 결함: 벤더 대체값의 실측값 저장, 상태 조회 시각의 측정일 오인. 벤더 실제 응답 기준으로 원인 추적·수정.</span>",
+    "lim.tag":"한계",
+    "lim.h2":"주장하지 않는 것",
+    "lim.lead":"위 수치: 한 플랫폼의 1년 기록. 아래는 이 수치로 입증되지 않는 것.",
+    "lim.1.t":"캘리브레이션 수치는 벤더 공개값","lim.1.d":"장비 오류·결맞음 시간은 각 벤더 공개값의 매일 기록. UQH 독자 측정 아님.",
+    "lim.2.t":"하드웨어 순위 아님","lim.2.d":"개선된 장비가 악화된 장비보다 낫다는 뜻 아님. 출발점이 다르고, 표는 수준이 아닌 변화.",
+    "lim.3.t":"작업 수는 이 플랫폼 기준","lim.3.d":"벤더별 실행량은 무료 할당·접근 조건·이곳에서 고른 실험의 결과. 벤더 점유율·품질과 무관.",
+    "lim.4.t":"시점 기록","lim.4.d":"수치 기준일 2026-12-14, 이 페이지 갱신 없음. 플랫폼은 베타 유지.",
+    "ft.home":"홈","ft.uqh":"UQH","ft.copy":"© 2026 joygoLive. All rights reserved."
+  }
+};
+</script>
+<script src="../../assets/i18n.js"></script>
+<!-- Analytics: GoatCounter — privacy-friendly, cookieless (no consent banner needed).
+     Dashboard: https://joygolive.goatcounter.com/ -->
+<script data-goatcounter="https://joygolive.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -45,6 +45,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
       <a href="#hardware" data-i18n="nav.hardware">Hardware</a>
       <a href="#access" data-i18n="nav.access">Access</a>
       <a href="#limits" data-i18n="nav.limits">Limits</a>
+      <a href="2026/" data-i18n="nav.review">2026 Review</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="language">
       <button data-lang="en" onclick="setLang('en')">EN</button>
@@ -610,6 +611,7 @@ document.getElementById('themeColor').content=(d==='dark'||(!d&&matchMedia('(pre
     <span class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" class="mk"><rect class="mk-bg" x=".6" y=".6" width="30.8" height="30.8" rx="6.6"/><rect class="mk-joy" x="6.5" y="12.5" width="5" height="13.5" rx="1"/><rect class="mk-go" x="13.5" y="17" width="5" height="9" rx="1"/><rect class="mk-live" x="20.5" y="8" width="5" height="18" rx="1"/></svg><span>joy<span class="go">go</span><span class="dot" style="color:var(--accent)">Live</span></span></span>
     <nav class="foot-links">
       <a href="../"><span data-i18n="ft.home">Home</span></a>
+      <a href="2026/"><span data-i18n="ft.review">2026 Operations Review</span></a>
     </nav>
     <span data-i18n="ft.copy">© 2026 joygoLive. All rights reserved.</span>
   </div>
@@ -692,6 +694,7 @@ const _L = {
     "why.1.t":"QEC-aware pipeline","why.1.d":"Error correction sits in the same flow as optimization and execution.","why.2.t":"Agent-native execution","why.2.d":"Multi-vendor runs orchestrated directly by AI agents over MCP.","why.3.t":"Result-quality evaluation","why.3.d":"Fidelity and benchmarking grounded in your own job history.","why.4.t":"Per-domain policy","why.4.d":"White-label control over features, devices, and access by domain and plan.",
     
     "nav.limits":"Limits",
+    "nav.review":"2026 Review",
     "lim.tag":"Limits","lim.h2":"What this does not claim","lim.lead":"The sections above describe what is built. Below is what none of it establishes.",
     "lim.1.t":"The pre-flight fidelity is an estimate","lim.1.d":"It is an error-budget calculation from published calibration data and gate counts, not a run. It ranks devices against each other; it does not predict the result of a specific job.",
     "lim.2.t":"Leaders boards reflect jobs run here","lim.2.d":"Device, SDK and optimizer rankings are computed from this platform's own job history. They are a record of observed runs, not a vendor-wide benchmark, and a short history produces a noisy board.",
@@ -699,7 +702,7 @@ const _L = {
     "lim.4.t":"Paid capability needs your own key","lim.4.d":"There is no platform allowance for QPU time or AI calls. Without a registered vendor key, a run stops at the simulator, and a vendor's own limits apply to the key you bring.",
     "lim.5.t":"Runtime sessions are not available yet","lim.5.d":"Batching many jobs under one device reservation is on the roadmap. Today each submission queues independently.",
     "lim.6.t":"Beta","lim.6.d":"Features and limits are not final, and the UI, API, CLI and MCP interfaces may change before general availability. No third-party security audit has been performed.",
-    "ft.home":"Home","ft.copy":"© 2026 joygoLive. All rights reserved."
+    "ft.home":"Home","ft.review":"2026 Operations Review","ft.copy":"© 2026 joygoLive. All rights reserved."
   },
   ko:{
     "nav.access":"이용 형태",
@@ -776,6 +779,7 @@ const _L = {
     "why.1.t":"QEC 통합 파이프라인","why.1.d":"오류정정이 최적화·실행과 같은 흐름 안에 있습니다.","why.2.t":"에이전트 네이티브 실행","why.2.d":"멀티벤더 실행을 MCP로 AI 에이전트가 직접 오케스트레이션.","why.3.t":"결과 품질 평가","why.3.d":"본인의 작업 이력에 기반한 충실도·벤치마킹.","why.4.t":"도메인별 정책","why.4.d":"도메인·플랜별로 기능·장비·접근을 제어하는 화이트라벨.",
     
     "nav.limits":"한계",
+    "nav.review":"2026 결산",
     "lim.tag":"한계","lim.h2":"주장하지 않는 것","lim.lead":"위 절들은 구축된 것을 설명합니다. 아래는 그중 어느 것도 보장하지 않는 것입니다.",
     "lim.1.t":"사전 평가 충실도는 추정값","lim.1.d":"공개된 캘리브레이션 데이터와 게이트 수로 계산한 에러 버짓이지 실행 결과가 아닙니다. 장비 간 순위를 매길 뿐, 특정 작업의 결과를 예측하지 않습니다.",
     "lim.2.t":"Leaders 보드는 이 플랫폼의 실행 기록","lim.2.d":"장비·SDK·옵티마이저 순위는 이 플랫폼에서 실행된 작업 이력으로 계산됩니다. 관측된 실행의 기록이지 벤더 전체 벤치마크가 아니며, 이력이 짧으면 순위가 불안정합니다.",
@@ -783,7 +787,7 @@ const _L = {
     "lim.4.t":"유료 기능은 본인 키 필요","lim.4.d":"QPU 시간과 AI 호출에 플랫폼 할당량은 없습니다. 등록한 벤더 키가 없으면 실행은 시뮬레이터에서 멈추고, 가져온 키에는 그 벤더의 한도가 그대로 적용됩니다.",
     "lim.5.t":"런타임 세션은 아직 없음","lim.5.d":"장비 하나를 예약해 여러 작업을 묶는 기능은 로드맵에 있습니다. 현재는 제출 건마다 독립적으로 대기합니다.",
     "lim.6.t":"베타","lim.6.d":"기능과 제약은 확정 전이며 UI·API·CLI·MCP 인터페이스는 정식 공개 전에 바뀔 수 있습니다. 제3자 보안 감사는 받지 않았습니다.",
-    "ft.home":"홈","ft.copy":"© 2026 joygoLive. All rights reserved."
+    "ft.home":"홈","ft.review":"2026 운영 결산","ft.copy":"© 2026 joygoLive. All rights reserved."
   }
 };
 </script>
